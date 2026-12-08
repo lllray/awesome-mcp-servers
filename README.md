@@ -573,6 +573,8 @@
 
 ---
 
+| [IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp) | — | TypeScript | MIT-licensed MCP servers (`https://imbawallet.com/mcp/docs` keyless + `https://imbawallet.com/mcp/spend` Ed25519 prepaid spend-only) for virtual Visa/MC cards, 150+ eSIMs & 20,000+ gift cards with zero crypto-withdrawal endpoints |
+
 ### <a id="other"></a>📦 Others
 
 | Project | ⭐ | Language | Description |
