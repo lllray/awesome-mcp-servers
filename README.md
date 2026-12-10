@@ -4,7 +4,7 @@
 
 > Curated collection of MCP servers, clients & SDKs — auto-collected from GitHub
 
-![Total](https://img.shields.io/badge/Total-6296-blue?style=flat-square) ![Stars](https://img.shields.io/badge/Stars-10768k%2B-yellow?style=flat-square) ![Today](https://img.shields.io/badge/Today-22-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-09-orange?style=flat-square)
+![Total](https://img.shields.io/badge/Total-6308-blue?style=flat-square) ![Stars](https://img.shields.io/badge/Stars-10790k%2B-yellow?style=flat-square) ![Today](https://img.shields.io/badge/Today-12-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-12-10-orange?style=flat-square)
 
 ---
 
@@ -18,61 +18,61 @@
 
 | Category | Count | Share |
 |----------|------:|------:|
-| 🏛️ Official & Reference | 322 | █ 5.1% |
+| 🏛️ Official & Reference | 323 | █ 5.1% |
 | 🗄️ Database | 238 | █ 3.8% |
-| ☁️ Cloud & Infrastructure | 281 | █ 4.5% |
-| 🔧 Developer Tools | 1490 | ███████ 23.7% |
-| 🔍 Search & Web | 594 | ███ 9.4% |
-| 📁 File System | 97 | █ 1.5% |
-| 🤖 AI & Models | 2289 | ████████████ 36.4% |
+| ☁️ Cloud & Infrastructure | 284 | █ 4.5% |
+| 🔧 Developer Tools | 1491 | ███████ 23.6% |
+| 🔍 Search & Web | 595 | ███ 9.4% |
+| 📁 File System | 98 | █ 1.6% |
+| 🤖 AI & Models | 2293 | ████████████ 36.4% |
 | 💬 Communication | 23 | █ 0.4% |
 | 📋 Productivity | 36 | █ 0.6% |
 | 📊 Data Processing | 99 | █ 1.6% |
-| 🔐 Security & Auth | 102 | █ 1.6% |
+| 🔐 Security & Auth | 103 | █ 1.6% |
 | 📦 Others | 725 | ███ 11.5% |
 
 ---
 
-## 🔥 Daily Trending (2026-12-09)
+## 🔥 Daily Trending (2026-12-10)
 
 | # | Project | ⭐ | 📈 Gain | Description |
 |:-:|---------|---:|-------:|-------------|
 | 1 | [morluto/rea](https://github.com/morluto/rea) | 11,640 | +4757 | Reverse engineer anything with agents, from app behavior dow |
 | 2 | [chopratejas/headroom](https://github.com/chopratejas/headroom) | 42,874 | +2560 | The Context Optimization Layer for LLM Applications |
-| 3 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | 12,102 | +1465 | A 1.2 MB pure-Rust rewrite of headless Blender built for AI  |
-| 4 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 14,747 | +1333 | A 1.2 MB pure-Rust rewrite of headless Blender built for AI  |
+| 3 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 16,649 | +1902 | A 1.2 MB pure-Rust rewrite of headless Blender built for AI  |
+| 4 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | 12,102 | +1465 | A 1.2 MB pure-Rust rewrite of headless Blender built for AI  |
 | 5 | [affaan-m/everything-claude-code](https://github.com/affaan-m/everything-claude-code) | 186,213 | +990 | The agent harness performance optimization system. Skills, i |
-| 6 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 319,869 | +883 | The agent harness performance optimization system. Skills, i |
-| 7 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 62,593 | +601 | Chrome DevTools for coding agents |
-| 8 | [xerj-org/xerj](https://github.com/xerj-org/xerj) | 26,634 | +574 | Local-first search engine and MCP server for AI agents. One  |
-| 9 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 158,885 | +505 | Turn any codebase, with its docs, SQL schemas, configs, and  |
-| 10 | [hitkeeen/blender-ai-mcp-addon](https://github.com/hitkeeen/blender-ai-mcp-addon) | 2,386 | +464 | AI assistant and MCP server for Blender: visual chat, scene  |
-| 11 | [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | 32,990 | +448 | Make Any Website your CLI & automate your logged-in Chrome f |
-| 12 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 97,779 | +442 | Write HTML. Render video. Built for agents. |
-| 13 | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 83,627 | +442 | 🌊 The leading agent orchestration platform for Claude. Deplo |
-| 14 | [diegosouzapw/OmniRoute](https://github.com/diegosouzapw/OmniRoute) | 79,174 | +440 | Never stop coding. The free AI gateway — one endpoint, 160+  |
-| 15 | [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym) | 14,706 | +414 | Self-hosted gym & body-weight tracker — plan routines, log w |
-| 16 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | 9,836 | +397 | Rewrite your whole app in Rust, one piece at a time, checked |
-| 17 | [openai/mcpfs](https://github.com/openai/mcpfs) | 3,478 | +382 | MCP Filesystem Tools |
-| 18 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 118,932 | +368 | Give your AI agent eyes to see the entire internet. Read & s |
-| 19 | [andrew-babo/muse4ai](https://github.com/andrew-babo/muse4ai) | 2,260 | +367 | Muse4AI — open-source desktop app that gives your Muse accou |
-| 20 | [NanoNets/Graft](https://github.com/NanoNets/Graft) | 4,665 | +355 | Turbocharge Claude Code, Cursor, Codex, Gemini & every codin |
+| 6 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 320,578 | +709 | The agent harness performance optimization system. Skills, i |
+| 7 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 63,233 | +640 | Chrome DevTools for coding agents |
+| 8 | [liebridunin1973/meshmuse](https://github.com/liebridunin1973/meshmuse) | 1,423 | +512 | AI assistant and MCP bridge for Blender: chat with a local o |
+| 9 | [hitkeeen/blender-ai-mcp-addon](https://github.com/hitkeeen/blender-ai-mcp-addon) | 2,386 | +464 | AI assistant and MCP server for Blender: visual chat, scene  |
+| 10 | [diegosouzapw/OmniRoute](https://github.com/diegosouzapw/OmniRoute) | 79,174 | +440 | Never stop coding. The free AI gateway — one endpoint, 160+  |
+| 11 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | 35,654 | +439 | MCP is the protocol for tool access. We're the virtualizatio |
+| 12 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 159,319 | +434 | Turn any codebase, with its docs, SQL schemas, configs, and  |
+| 13 | [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym) | 14,706 | +414 | Self-hosted gym & body-weight tracker — plan routines, log w |
+| 14 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 98,186 | +407 | Write HTML. Render video. Built for agents. |
+| 15 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | 9,836 | +397 | Rewrite your whole app in Rust, one piece at a time, checked |
+| 16 | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 83,995 | +368 | 🌊 The leading agent orchestration platform for Claude. Deplo |
+| 17 | [NanoNets/Graft](https://github.com/NanoNets/Graft) | 4,665 | +355 | Turbocharge Claude Code, Cursor, Codex, Gemini & every codin |
+| 18 | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 15,644 | +300 | Local video editor for coding agents: 42 FFmpeg tools with a |
+| 19 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 119,210 | +278 | Give your AI agent eyes to see the entire internet. Read & s |
+| 20 | [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) | 13,243 | +260 | A lightweight, cross-platform remote desktop software with s |
 
 ---
 
 ## 📁 Categories
 
-- [🏛️ Official & Reference](#official) (322)
+- [🏛️ Official & Reference](#official) (323)
 - [🗄️ Database](#database) (238)
-- [☁️ Cloud & Infrastructure](#cloud) (281)
-- [🔧 Developer Tools](#dev-tools) (1490)
-- [🔍 Search & Web](#web-search) (594)
-- [📁 File System](#file-system) (97)
-- [🤖 AI & Models](#ai-ml) (2289)
+- [☁️ Cloud & Infrastructure](#cloud) (284)
+- [🔧 Developer Tools](#dev-tools) (1491)
+- [🔍 Search & Web](#web-search) (595)
+- [📁 File System](#file-system) (98)
+- [🤖 AI & Models](#ai-ml) (2293)
 - [💬 Communication](#communication) (23)
 - [📋 Productivity](#productivity) (36)
 - [📊 Data Processing](#data) (99)
-- [🔐 Security & Auth](#security) (102)
+- [🔐 Security & Auth](#security) (103)
 - [📦 Others](#other) (725)
 
 ---
@@ -81,44 +81,44 @@
 
 | Project | ⭐ | Language | Description |
 |---------|---:|:--------:|-------------|
-| [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | 92,678 | TypeScript | Model Context Protocol Servers |
-| [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | 49,487 | Python | Official, Anthropic-managed directory of high quality Claude Code Plug |
+| [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | 92,711 | TypeScript | Model Context Protocol Servers |
+| [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | 49,555 | Python | Official, Anthropic-managed directory of high quality Claude Code Plug |
 | [sickn33/antigravity-awesome-skills](https://github.com/sickn33/antigravity-awesome-skills) | 42,601 | Python | The Ultimate Collection of 900+ Agentic Skills for Claude Code/Antigra |
-| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | 29,252 | Python | Security scanner for AI agent skills. Detect vulnerabilities, maliciou |
-| [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) | 25,103 | Python | The official Python SDK for Model Context Protocol servers and clients |
-| [nexu-io/openmotion](https://github.com/nexu-io/openmotion) | 19,334 | TypeScript | The open-source Claude Motion & CapCut alternative. Turn a reference v |
-| [microsoft/mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners) | 17,826 | Jupyter Notebook | This open-source curriculum introduces the fundamentals of Model Conte |
-| [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) | 13,893 | TypeScript | The official TypeScript SDK for Model Context Protocol servers and cli |
+| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | 29,363 | Python | Security scanner for AI agent skills. Detect vulnerabilities, maliciou |
+| [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) | 25,113 | Python | The official Python SDK for Model Context Protocol servers and clients |
+| [nexu-io/openmotion](https://github.com/nexu-io/openmotion) | 19,479 | TypeScript | The open-source Claude Motion & CapCut alternative. Turn a reference v |
+| [microsoft/mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners) | 17,836 | Jupyter Notebook | This open-source curriculum introduces the fundamentals of Model Conte |
+| [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) | 13,897 | TypeScript | The official TypeScript SDK for Model Context Protocol servers and cli |
 | [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) | 13,729 | Python | AI-powered reverse engineering assistant that bridges IDA Pro with lan |
-| [creativetimofficial/ui](https://github.com/creativetimofficial/ui) | 12,179 | TypeScript | Open-source components, blocks, and AI agents designed to speed up you |
-| [modelcontextprotocol/inspector](https://github.com/modelcontextprotocol/inspector) | 11,455 | TypeScript | Visual testing tool for MCP servers |
-| [mcp-use/mcp-use](https://github.com/mcp-use/mcp-use) | 11,065 | TypeScript | The fullstack MCP framework to develop MCP Apps for ChatGPT / Claude & |
-| [awslabs/mcp](https://github.com/awslabs/mcp) | 10,011 | Python | Official MCP Servers for AWS |
-| [modelcontextprotocol/modelcontextprotocol](https://github.com/modelcontextprotocol/modelcontextprotocol) | 9,873 | TypeScript | Specification and documentation for the Model Context Protocol |
+| [creativetimofficial/ui](https://github.com/creativetimofficial/ui) | 12,181 | TypeScript | Open-source components, blocks, and AI agents designed to speed up you |
+| [modelcontextprotocol/inspector](https://github.com/modelcontextprotocol/inspector) | 11,461 | TypeScript | Visual testing tool for MCP servers |
+| [mcp-use/mcp-use](https://github.com/mcp-use/mcp-use) | 11,066 | TypeScript | The fullstack MCP framework to develop MCP Apps for ChatGPT / Claude & |
+| [awslabs/mcp](https://github.com/awslabs/mcp) | 10,013 | Python | Official MCP Servers for AWS |
+| [modelcontextprotocol/modelcontextprotocol](https://github.com/modelcontextprotocol/modelcontextprotocol) | 9,882 | TypeScript | Specification and documentation for the Model Context Protocol |
 | [pietrozullo/mcp-use](https://github.com/mcp-use/mcp-use) | 9,344 | TypeScript | The fullstack MCP framework to develop MCP Apps for ChatGPT / Claude & |
-| [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) | 8,365 | Python | The Unofficial and Awesome Home Assistant MCP Server |
-| [modelcontextprotocol/registry](https://github.com/modelcontextprotocol/registry) | 7,545 | Go | A community driven registry service for Model Context Protocol (MCP) s |
-| [modelcontextprotocol/go-sdk](https://github.com/modelcontextprotocol/go-sdk) | 5,458 | Go | The official Go SDK for Model Context Protocol servers and clients. Ma |
-| [makenotion/notion-mcp-server](https://github.com/makenotion/notion-mcp-server) | 4,744 | TypeScript | Official Notion MCP Server |
-| [modelcontextprotocol/csharp-sdk](https://github.com/modelcontextprotocol/csharp-sdk) | 4,681 | C# | The official C# SDK for Model Context Protocol servers and clients. Ma |
+| [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) | 8,381 | Python | The Unofficial and Awesome Home Assistant MCP Server |
+| [modelcontextprotocol/registry](https://github.com/modelcontextprotocol/registry) | 7,551 | Go | A community driven registry service for Model Context Protocol (MCP) s |
+| [modelcontextprotocol/go-sdk](https://github.com/modelcontextprotocol/go-sdk) | 5,461 | Go | The official Go SDK for Model Context Protocol servers and clients. Ma |
+| [makenotion/notion-mcp-server](https://github.com/makenotion/notion-mcp-server) | 4,748 | TypeScript | Official Notion MCP Server |
+| [modelcontextprotocol/csharp-sdk](https://github.com/modelcontextprotocol/csharp-sdk) | 4,682 | C# | The official C# SDK for Model Context Protocol servers and clients. Ma |
 | [Pimzino/spec-workflow-mcp](https://github.com/Pimzino/spec-workflow-mcp) | 4,303 | TypeScript | A Model Context Protocol (MCP) server that provides structured spec-dr |
-| [modelcontextprotocol/rust-sdk](https://github.com/modelcontextprotocol/rust-sdk) | 4,211 | Rust | The official Rust SDK for the Model Context Protocol |
+| [modelcontextprotocol/rust-sdk](https://github.com/modelcontextprotocol/rust-sdk) | 4,214 | Rust | The official Rust SDK for the Model Context Protocol |
 | [makenotion/notion-mcp](https://github.com/makenotion/notion-mcp-server) | 3,964 | TypeScript | Official Notion MCP Server |
-| [microsoft/mcp](https://github.com/microsoft/mcp) | 3,924 | C# | Catalog of official Microsoft MCP (Model Context Protocol) server impl |
-| [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws) | 3,794 | Python | Official, AWS-supported MCP servers, skills, and plugins to help AI ag |
+| [microsoft/mcp](https://github.com/microsoft/mcp) | 3,928 | C# | Catalog of official Microsoft MCP (Model Context Protocol) server impl |
+| [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws) | 3,803 | Python | Official, AWS-supported MCP servers, skills, and plugins to help AI ag |
 | [modelcontextprotocol/java-sdk](https://github.com/modelcontextprotocol/java-sdk) | 3,789 | Java | The official Java SDK for Model Context Protocol servers and clients.  |
 | [liaokongVFX/MCP-Chinese-Getting-Started-Guide](https://github.com/liaokongVFX/MCP-Chinese-Getting-Started-Guide) | 3,592 | - | Model Context Protocol(MCP) 编程极速入门 |
 | [huangjunsen0406/py-xiaozhi](https://github.com/huangjunsen0406/py-xiaozhi) | 3,575 | Python | A Python-based Xiaozhi AI for users who want the full Xiaozhi experien |
-| [snyk/agent-scan](https://github.com/snyk/agent-scan) | 3,331 | Python | Security scanner for AI agents, MCP servers and agent skills. |
+| [snyk/agent-scan](https://github.com/snyk/agent-scan) | 3,333 | Python | Security scanner for AI agents, MCP servers and agent skills. |
 | [cortex-docs/cortex](https://github.com/cortex-docs/cortex) | 3,284 | TypeScript | Generate typed SDKs from OpenAPI, AsyncAPI, GraphQL, gRPC, and OpenRPC |
 | [metorial/metorial](https://github.com/metorial/metorial) | 3,226 | TypeScript | Connect any AI model to 600+ integrations; powered by MCP 📡 🚀 |
-| [modelcontextprotocol/ext-apps](https://github.com/modelcontextprotocol/ext-apps) | 3,222 | TypeScript | Official repo for spec & SDK of MCP Apps protocol - standard for UIs e |
-| [supermemoryai/apple-mcp](https://github.com/supermemoryai/apple-mcp) | 3,110 | TypeScript | Collection of apple-native tools for the model context protocol. |
-| [perplexityai/modelcontextprotocol](https://github.com/perplexityai/modelcontextprotocol) | 2,690 | TypeScript | The official MCP server implementation for the Perplexity API Platform |
+| [modelcontextprotocol/ext-apps](https://github.com/modelcontextprotocol/ext-apps) | 3,225 | TypeScript | Official repo for spec & SDK of MCP Apps protocol - standard for UIs e |
+| [supermemoryai/apple-mcp](https://github.com/supermemoryai/apple-mcp) | 3,111 | TypeScript | Collection of apple-native tools for the model context protocol. |
+| [perplexityai/modelcontextprotocol](https://github.com/perplexityai/modelcontextprotocol) | 2,691 | TypeScript | The official MCP server implementation for the Perplexity API Platform |
 | [knowsuchagency/mcp2cli](https://github.com/knowsuchagency/mcp2cli) | 2,453 | Python | Turn any MCP server or OpenAPI spec into a CLI — at runtime, with zero |
-| [containers/kubernetes-mcp-server](https://github.com/containers/kubernetes-mcp-server) | 2,311 | Go | Model Context Protocol (MCP) server for Kubernetes and OpenShift |
-| [modelcontextprotocol/mcpb](https://github.com/modelcontextprotocol/mcpb) | 2,195 | TypeScript | Desktop Extensions: One-click local MCP server installation in desktop |
-| [chongdashu/unreal-mcp](https://github.com/chongdashu/unreal-mcp) | 2,146 | C++ | Enable AI assistant clients like Cursor, Windsurf and Claude Desktop t |
+| [containers/kubernetes-mcp-server](https://github.com/containers/kubernetes-mcp-server) | 2,314 | Go | Model Context Protocol (MCP) server for Kubernetes and OpenShift |
+| [modelcontextprotocol/mcpb](https://github.com/modelcontextprotocol/mcpb) | 2,197 | TypeScript | Desktop Extensions: One-click local MCP server installation in desktop |
+| [chongdashu/unreal-mcp](https://github.com/chongdashu/unreal-mcp) | 2,151 | C++ | Enable AI assistant clients like Cursor, Windsurf and Claude Desktop t |
 | [ppl-ai/modelcontextprotocol](https://github.com/perplexityai/modelcontextprotocol) | 1,989 | TypeScript | The official MCP server implementation for the Perplexity API Platform |
 | [forloopcodes/contextplus](https://github.com/forloopcodes/contextplus) | 1,988 | TypeScript | Semantic Intelligence for Large-Scale Engineering. Context+ is an MCP  |
 
@@ -129,45 +129,45 @@
 | Project | ⭐ | Language | Description |
 |---------|---:|:--------:|-------------|
 | [netdata/netdata](https://github.com/netdata/netdata) | 77,919 | C | The fastest path to AI-powered full stack observability, even for lean |
-| [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | 49,847 | Go | MCP server that indexes your codebase into a persistent knowledge grap |
+| [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | 49,883 | Go | MCP server that indexes your codebase into a persistent knowledge grap |
 | [mindsdb/mindsdb](https://github.com/mindsdb/mindsdb) | 38,602 | Python | Query Engine for AI Analytics: Build self-reasoning agents across all  |
-| [t8y2/dbx](https://github.com/t8y2/dbx) | 32,794 | Rust | 20 MB lightweight cross-platform database client for 70+ databases, in |
-| [OtterMind/Chat2DB](https://github.com/OtterMind/Chat2DB) | 28,395 | Java | Chat2DB is a free, cross-platform, local-first database client and SQL |
-| [googleapis/mcp-toolbox](https://github.com/googleapis/mcp-toolbox) | 17,176 | Go | MCP Toolbox for Databases is an open source MCP server for databases. |
+| [t8y2/dbx](https://github.com/t8y2/dbx) | 32,889 | Rust | 20 MB lightweight cross-platform database client for 70+ databases, in |
+| [OtterMind/Chat2DB](https://github.com/OtterMind/Chat2DB) | 28,391 | Java | Chat2DB is a free, cross-platform, local-first database client and SQL |
+| [googleapis/mcp-toolbox](https://github.com/googleapis/mcp-toolbox) | 17,192 | Go | MCP Toolbox for Databases is an open source MCP server for databases. |
 | [googleapis/genai-toolbox](https://github.com/googleapis/genai-toolbox) | 13,959 | Go | MCP Toolbox for Databases is an open source MCP server for databases. |
-| [JoeanAmier/XHS-Downloader](https://github.com/JoeanAmier/XHS-Downloader) | 13,581 | Python | 小红书（XiaoHongShu、RedNote）链接提取/作品采集工具：提取账号发布、收藏、点赞、专辑作品链接；提取搜索结果作品、用户链接； |
-| [ccfos/nightingale](https://github.com/ccfos/nightingale) | 13,563 | Go | Open-source, self-hosted alerting for metrics, logs, and databases. In |
+| [JoeanAmier/XHS-Downloader](https://github.com/JoeanAmier/XHS-Downloader) | 13,595 | Python | 小红书（XiaoHongShu、RedNote）链接提取/作品采集工具：提取账号发布、收藏、点赞、专辑作品链接；提取搜索结果作品、用户链接； |
+| [ccfos/nightingale](https://github.com/ccfos/nightingale) | 13,569 | Go | Open-source, self-hosted alerting for metrics, logs, and databases. In |
 | [tobymao/sqlglot](https://github.com/tobymao/sqlglot) | 8,971 | Python | Python SQL Parser and Transpiler |
-| [Gentleman-Programming/engram](https://github.com/Gentleman-Programming/engram) | 8,481 | Go | Persistent memory system for AI coding agents. Agent-agnostic Go binar |
-| [builderz-labs/mission-control](https://github.com/builderz-labs/mission-control) | 6,562 | TypeScript | Open-source dashboard for AI agent orchestration. Manage agent fleets, |
-| [TabularisDB/tabularis](https://github.com/TabularisDB/tabularis) | 5,639 | TypeScript | A lightweight, cross-platform database client for developers. Supports |
-| [clidey/whodb](https://github.com/clidey/whodb) | 5,081 | Go | Where data access meets operational intelligence |
-| [NateBJones-Projects/OB1](https://github.com/NateBJones-Projects/OB1) | 4,803 | TypeScript | Open Brain — The infrastructure layer for your thinking. One database, |
+| [Gentleman-Programming/engram](https://github.com/Gentleman-Programming/engram) | 8,503 | Go | Persistent memory system for AI coding agents. Agent-agnostic Go binar |
+| [builderz-labs/mission-control](https://github.com/builderz-labs/mission-control) | 6,567 | TypeScript | Open-source dashboard for AI agent orchestration. Manage agent fleets, |
+| [TabularisDB/tabularis](https://github.com/TabularisDB/tabularis) | 5,644 | TypeScript | A lightweight, cross-platform database client for developers. Supports |
+| [clidey/whodb](https://github.com/clidey/whodb) | 5,083 | Go | Where data access meets operational intelligence |
+| [NateBJones-Projects/OB1](https://github.com/NateBJones-Projects/OB1) | 4,804 | TypeScript | Open Brain — The infrastructure layer for your thinking. One database, |
 | [prest/prest](https://github.com/prest/prest) | 4,623 | Go | PostgreSQL ➕ REST, low-code, simplify and accelerate development, ⚡ in |
-| [panaversity/learn-agentic-ai](https://github.com/panaversity/learn-agentic-ai) | 4,417 | Jupyter Notebook | Learn Agentic AI using Dapr Agentic Cloud Ascent (DACA) Design Pattern |
-| [bytebase/dbhub](https://github.com/bytebase/dbhub) | 4,106 | TypeScript | Zero-dependency, token-efficient database MCP server for Postgres, MyS |
+| [panaversity/learn-agentic-ai](https://github.com/panaversity/learn-agentic-ai) | 4,418 | Jupyter Notebook | Learn Agentic AI using Dapr Agentic Cloud Ascent (DACA) Design Pattern |
+| [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | 4,225 | TypeScript | Self-hostable CRM template for WhatsApp — shared inbox, contacts, sale |
+| [bytebase/dbhub](https://github.com/bytebase/dbhub) | 4,115 | TypeScript | Zero-dependency, token-efficient database MCP server for Postgres, MyS |
 | [tigerless-labs/agent-memory](https://github.com/tigerless-labs/agent-memory) | 4,053 | Python | Long-term memory runtime for AI agents — plain Markdown as the source  |
-| [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | 3,977 | TypeScript | Self-hostable CRM template for WhatsApp — shared inbox, contacts, sale |
-| [xpf0000/FlyEnv](https://github.com/xpf0000/FlyEnv) | 3,413 | TypeScript | Native local development environment for Windows, macOS & Linux. Run P |
+| [xpf0000/FlyEnv](https://github.com/xpf0000/FlyEnv) | 3,418 | TypeScript | Native local development environment for Windows, macOS & Linux. Run P |
 | [dosco/deeporg](https://github.com/dosco/deeporg) | 3,260 | Go | DeepORG (formerly GraphJin) — one AI agent for your whole organization |
 | [butterbase-ai/butterbase](https://github.com/butterbase-ai/butterbase) | 3,034 | TypeScript | Open-source backend-as-a-service. Postgres, auth, storage, functions,  |
 | [supabase/mcp](https://github.com/supabase/mcp) | 3,010 | TypeScript | Connect Supabase to your AI assistants |
-| [crbnos/carbon](https://github.com/crbnos/carbon) | 2,887 | TypeScript | Carbon is an open source ERP, MES and QMS for manufacturing. Perfect f |
+| [crbnos/carbon](https://github.com/crbnos/carbon) | 2,886 | TypeScript | Carbon is an open source ERP, MES and QMS for manufacturing. Perfect f |
 | [supabase-community/supabase-mcp](https://github.com/supabase-community/supabase-mcp) | 2,497 | TypeScript | Connect Supabase to your AI assistants |
-| [benborla/mcp-server-mysql](https://github.com/benborla/mcp-server-mysql) | 2,236 | JavaScript | A Model Context Protocol server that provides read-only access to MySQ |
+| [benborla/mcp-server-mysql](https://github.com/benborla/mcp-server-mysql) | 2,237 | JavaScript | A Model Context Protocol server that provides read-only access to MySQ |
 | [crystaldba/postgres-mcp](https://github.com/crystaldba/postgres-mcp) | 2,216 | Python | Postgres MCP Pro provides configurable read/write access and performan |
-| [doobidoo/mcp-memory-service](https://github.com/doobidoo/mcp-memory-service) | 2,201 | Python | Open-source persistent memory for AI agent pipelines (LangGraph, CrewA |
-| [Syngnat/GoNavi](https://github.com/Syngnat/GoNavi) | 2,118 | TypeScript | 原生轻量数据库客户端（Go + Wails + React，~30MB）：SQL/缓存/向量/消息/国产库，内置 AI 与 MCP，告别 E |
-| [timescale/pg-aiguide](https://github.com/timescale/pg-aiguide) | 1,892 | Python | MCP server and Claude plugin for Postgres skills and documentation. He |
+| [doobidoo/mcp-memory-service](https://github.com/doobidoo/mcp-memory-service) | 2,203 | Python | Open-source persistent memory for AI agent pipelines (LangGraph, CrewA |
+| [Syngnat/GoNavi](https://github.com/Syngnat/GoNavi) | 2,119 | TypeScript | 原生轻量数据库客户端（Go + Wails + React，~30MB）：SQL/缓存/向量/消息/国产库，内置 AI 与 MCP，告别 E |
+| [timescale/pg-aiguide](https://github.com/timescale/pg-aiguide) | 1,893 | Python | MCP server and Claude plugin for Postgres skills and documentation. He |
 | [dineug/erd-editor](https://github.com/dineug/erd-editor) | 1,726 | TypeScript | ERD Editor: design database schemas visually, import SQL DDL, GraphQL, |
 | [Rohithgilla12/data-peek](https://github.com/Rohithgilla12/data-peek) | 1,683 | TypeScript | A minimal, fast, database client desktop application. Built for develo |
-| [Azure/data-api-builder](https://github.com/Azure/data-api-builder) | 1,558 | C# | Data API builder provides modern REST, GraphQL endpoints and MCP tools |
+| [Azure/data-api-builder](https://github.com/Azure/data-api-builder) | 1,556 | C# | Data API builder provides modern REST, GraphQL endpoints and MCP tools |
 | [Dataojitori/nocturne_memory](https://github.com/Dataojitori/nocturne_memory) | 1,446 | Python | 一个基于uri而不是RAG的轻量级、可回滚、可视化的 **AI 外挂MCP记忆库**。让你的 AI 拥有跨模型，跨会话，跨工具的持久的结构化 |
 | [designcomputer/mysql_mcp_server](https://github.com/designcomputer/mysql_mcp_server) | 1,427 | Python | A Model Context Protocol (MCP) server that enables secure interaction  |
 | [TencentCloudBase/CloudBase-AI-Toolkit](https://github.com/TencentCloudBase/CloudBase-AI-Toolkit) | 1,177 | TypeScript | Backend for AI coding agents on CloudBase — database, auth, functions  |
-| [mongodb-js/mongodb-mcp-server](https://github.com/mongodb-js/mongodb-mcp-server) | 1,170 | TypeScript | A Model Context Protocol server to connect to MongoDB databases and Mo |
+| [mongodb-js/mongodb-mcp-server](https://github.com/mongodb-js/mongodb-mcp-server) | 1,171 | TypeScript | A Model Context Protocol server to connect to MongoDB databases and Mo |
 | [debba/tabularis](https://github.com/debba/tabularis) | 1,145 | TypeScript | A lightweight, developer-focused database management tool. Supports My |
-| [agentic-community/mcp-gateway-registry](https://github.com/agentic-community/mcp-gateway-registry) | 1,090 | Python | Enterprise-ready MCP Gateway & Registry that centralizes AI developmen |
+| [agentic-community/mcp-gateway-registry](https://github.com/agentic-community/mcp-gateway-registry) | 1,091 | Python | Enterprise-ready MCP Gateway & Registry that centralizes AI developmen |
 
 ---
 
@@ -175,44 +175,44 @@
 
 | Project | ⭐ | Language | Description |
 |---------|---:|:--------:|-------------|
-| [n8n-io/n8n](https://github.com/n8n-io/n8n) | 213,614 | TypeScript | Fair-code workflow automation platform with native AI capabilities. Co |
-| [Kong/kong](https://github.com/Kong/kong) | 44,471 | Lua | 🦍 The API and AI Gateway |
-| [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet) | 41,378 | JavaScript | Open-source foundation of ToolJet AI - the enterprise app generation p |
-| [SigNoz/signoz](https://github.com/SigNoz/signoz) | 32,820 | TypeScript | SigNoz is an open-source, OpenTelemetry-native observability platform  |
-| [triggerdotdev/trigger.dev](https://github.com/triggerdotdev/trigger.dev) | 16,925 | TypeScript | Trigger.dev – build and deploy fully‑managed AI agents and workflows |
-| [budtmo/docker-android](https://github.com/budtmo/docker-android) | 16,279 | Python | Android in docker solution with noVNC supported, video recording and m |
+| [n8n-io/n8n](https://github.com/n8n-io/n8n) | 213,655 | TypeScript | Fair-code workflow automation platform with native AI capabilities. Co |
+| [Kong/kong](https://github.com/Kong/kong) | 44,475 | Lua | 🦍 The API and AI Gateway |
+| [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet) | 41,379 | JavaScript | Open-source foundation of ToolJet AI - the enterprise app generation p |
+| [SigNoz/signoz](https://github.com/SigNoz/signoz) | 32,828 | TypeScript | SigNoz is an open-source, OpenTelemetry-native observability platform  |
+| [triggerdotdev/trigger.dev](https://github.com/triggerdotdev/trigger.dev) | 16,934 | TypeScript | Trigger.dev – build and deploy fully‑managed AI agents and workflows |
+| [budtmo/docker-android](https://github.com/budtmo/docker-android) | 16,284 | Python | Android in docker solution with noVNC supported, video recording and m |
 | [apache/apisix](https://github.com/apache/apisix) | 16,257 | Lua | The Cloud-Native API Gateway and AI Gateway |
-| [liketrek/TREK](https://github.com/liketrek/TREK) | 16,233 | TypeScript | The most complete open-source travel planner: real-time collaboration, |
-| [spree/spree](https://github.com/spree/spree) | 15,882 | Ruby | Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel |
-| [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 15,344 | Python | Local video editor for coding agents: 42 FFmpeg tools with a machine-r |
+| [liketrek/TREK](https://github.com/liketrek/TREK) | 16,244 | TypeScript | The most complete open-source travel planner: real-time collaboration, |
+| [spree/spree](https://github.com/spree/spree) | 15,885 | Ruby | Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel |
+| [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 15,644 | Python | Local video editor for coding agents: 42 FFmpeg tools with a machine-r |
 | [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym) | 14,706 | JavaScript | Self-hosted gym & body-weight tracker — plan routines, log workouts (s |
 | [cert-manager/cert-manager](https://github.com/cert-manager/cert-manager) | 13,635 | Go | Automatically provision and manage TLS certificates in Kubernetes |
-| [0xJacky/nginx-ui](https://github.com/0xJacky/nginx-ui) | 11,954 | Go | Yet another WebUI for Nginx |
-| [TykTechnologies/tyk](https://github.com/TykTechnologies/tyk) | 10,910 | Go | Open Source API and AI Gateway supporting REST, GraphQL, TCP, gRPC and |
-| [mutonby/openshorts](https://github.com/mutonby/openshorts) | 10,382 | Python | Open source AI clip generator: turns long videos into viral 9:16 short |
+| [0xJacky/nginx-ui](https://github.com/0xJacky/nginx-ui) | 11,958 | Go | Yet another WebUI for Nginx |
+| [TykTechnologies/tyk](https://github.com/TykTechnologies/tyk) | 10,911 | Go | Open Source API and AI Gateway supporting REST, GraphQL, TCP, gRPC and |
+| [mutonby/openshorts](https://github.com/mutonby/openshorts) | 10,407 | Python | Open source AI clip generator: turns long videos into viral 9:16 short |
 | [openstatusHQ/openstatus](https://github.com/openstatusHQ/openstatus) | 9,304 | TypeScript | 🫖 Status page with uptime monitoring & API monitoring as code   🫖 |
-| [webiny/webiny-js](https://github.com/webiny/webiny-js) | 8,061 | TypeScript | Open-source, self-hosted CMS platform on AWS serverless (Lambda, Dynam |
-| [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway) | 6,742 | Rust | Next Generation Agentic Proxy for AI Agents and MCP servers |
-| [bethington/ghidra-mcp](https://github.com/bethington/ghidra-mcp) | 6,471 | Java | Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. |
+| [webiny/webiny-js](https://github.com/webiny/webiny-js) | 8,060 | TypeScript | Open-source, self-hosted CMS platform on AWS serverless (Lambda, Dynam |
+| [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway) | 6,768 | Rust | Next Generation Agentic Proxy for AI Agents and MCP servers |
+| [bethington/ghidra-mcp](https://github.com/bethington/ghidra-mcp) | 6,474 | Java | Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. |
 | [oomol-lab/open-connector](https://github.com/oomol-lab/open-connector) | 6,372 | TypeScript | Open-source auth gateway connecting 1000+ SaaS providers to AI agents  |
-| [IBM/mcp-context-forge](https://github.com/IBM/mcp-context-forge) | 4,976 | Python | An AI Gateway, registry, and proxy that sits in front of any MCP, A2A, |
+| [IBM/mcp-context-forge](https://github.com/IBM/mcp-context-forge) | 4,984 | Python | An AI Gateway, registry, and proxy that sits in front of any MCP, A2A, |
 | [microsandbox/microsandbox](https://github.com/zerocore-ai/microsandbox) | 4,889 | Rust | opensource self-hosted sandboxes for ai agents |
-| [cloudflare/mcp-server-cloudflare](https://github.com/cloudflare/mcp-server-cloudflare) | 4,523 | TypeScript |  |
-| [skyhook-io/radar](https://github.com/skyhook-io/radar) | 4,385 | TypeScript | Modern Kubernetes visibility. Topology, event timeline, and service tr |
-| [octelium/octelium](https://github.com/octelium/octelium) | 4,239 | Go | A next-gen FOSS self-hosted unified zero trust secure access platform  |
+| [cloudflare/mcp-server-cloudflare](https://github.com/cloudflare/mcp-server-cloudflare) | 4,522 | TypeScript |  |
+| [skyhook-io/radar](https://github.com/skyhook-io/radar) | 4,403 | TypeScript | Modern Kubernetes visibility. Topology, event timeline, and service tr |
+| [octelium/octelium](https://github.com/octelium/octelium) | 4,240 | Go | A next-gen FOSS self-hosted unified zero trust secure access platform  |
 | [txn2/kubefwd](https://github.com/txn2/kubefwd) | 4,188 | Go | Bulk port forwarding Kubernetes services for local development. |
 | [microfeed/microfeed](https://github.com/microfeed/microfeed) | 4,153 | TypeScript | an agentic cms self-hosted on cloudflare, for podcasts, blogs, photos, |
-| [vibheksoni/stealth-browser-mcp](https://github.com/vibheksoni/stealth-browser-mcp) | 3,429 | Python | Stealth browser automation for AI agents over MCP and the Chrome DevTo |
-| [microsoft/skills](https://github.com/microsoft/skills) | 3,325 | TypeScript | Skills, MCP servers, Custom Agents, Agents.md for SDKs to ground Codin |
+| [vibheksoni/stealth-browser-mcp](https://github.com/vibheksoni/stealth-browser-mcp) | 3,430 | Python | Stealth browser automation for AI agents over MCP and the Chrome DevTo |
+| [microsoft/skills](https://github.com/microsoft/skills) | 3,329 | TypeScript | Skills, MCP servers, Custom Agents, Agents.md for SDKs to ground Codin |
 | [glincker/thesvg](https://github.com/glincker/thesvg) | 3,065 | TypeScript | The open SVG brand library: 7,600+ brand logos and cloud icons (AWS, A |
-| [CrossPaste/crosspaste-desktop](https://github.com/CrossPaste/crosspaste-desktop) | 2,771 | Kotlin | Cross-device clipboard sync for macOS, Windows & Linux — end-to-end en |
-| [metatool-ai/metamcp](https://github.com/metatool-ai/metamcp) | 2,761 | TypeScript | MCP Aggregator, Orchestrator, Middleware, Gateway in one docker |
-| [stacklok/toolhive](https://github.com/stacklok/toolhive) | 2,375 | Go | ToolHive makes deploying MCP servers easy, secure and fun |
-| [AmoyLab/Unla](https://github.com/AmoyLab/Unla) | 2,274 | TypeScript | 🧩 MCP Gateway - A lightweight gateway service that instantly transform |
-| [microsoft/azure-devops-mcp](https://github.com/microsoft/azure-devops-mcp) | 2,113 | TypeScript | The MCP server for Azure DevOps, bringing the power of Azure DevOps di |
+| [CrossPaste/crosspaste-desktop](https://github.com/CrossPaste/crosspaste-desktop) | 2,773 | Kotlin | Cross-device clipboard sync for macOS, Windows & Linux — end-to-end en |
+| [metatool-ai/metamcp](https://github.com/metatool-ai/metamcp) | 2,760 | TypeScript | MCP Aggregator, Orchestrator, Middleware, Gateway in one docker |
+| [stacklok/toolhive](https://github.com/stacklok/toolhive) | 2,379 | Go | ToolHive makes deploying MCP servers easy, secure and fun |
+| [AmoyLab/Unla](https://github.com/AmoyLab/Unla) | 2,276 | TypeScript | 🧩 MCP Gateway - A lightweight gateway service that instantly transform |
+| [microsoft/azure-devops-mcp](https://github.com/microsoft/azure-devops-mcp) | 2,112 | TypeScript | The MCP server for Azure DevOps, bringing the power of Azure DevOps di |
 | [metatool-ai/metatool-app](https://github.com/metatool-ai/metamcp) | 2,059 | TypeScript | MCP Aggregator, Orchestrator, Middleware, Gateway in one docker |
 | [amoylab/unla](https://github.com/AmoyLab/Unla) | 2,042 | TypeScript | 🧩 MCP Gateway - A lightweight gateway service that instantly transform |
-| [awslabs/cli-agent-orchestrator](https://github.com/awslabs/cli-agent-orchestrator) | 1,937 | Python | Multi-agent orchestration for AI coding CLIs — Claude Code, Kiro, Code |
+| [awslabs/cli-agent-orchestrator](https://github.com/awslabs/cli-agent-orchestrator) | 1,944 | Python | Multi-agent orchestration for AI coding CLIs — Claude Code, Kiro, Code |
 | [yomorun/yomo](https://github.com/yomorun/yomo) | 1,906 | Go | 🦖 Serverless AI Agent Framework with Geo-distributed Edge AI Infra. |
 | [patrickchugh/terravision](https://github.com/patrickchugh/terravision) | 1,707 | Python | Professional cloud architecture diagrams with official AWS, Azure and  |
 
@@ -222,45 +222,45 @@
 
 | Project | ⭐ | Language | Description |
 |---------|---:|:--------:|-------------|
-| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 160,125 | TypeScript | A cross-platform desktop All-in-One assistant tool for Claude Code, Co |
-| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 118,932 | Python | Give your AI agent eyes to see the entire internet. Read & search Twit |
-| [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 109,812 | TypeScript | An open-source AI agent that brings the power of Gemini directly into  |
-| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | 81,304 | Python | A curated list of awesome Claude Skills, resources, and tools for cust |
-| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 51,211 | Python | Installable GitHub library of 1,935+ agentic skills for Claude Code, C |
-| [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) | 43,393 | TypeScript | 📨 The ultimate agentic social media scheduling tool 🤖 |
-| [PostHog/posthog](https://github.com/PostHog/posthog) | 41,459 | Python | :hedgehog: PostHog is the leading platform for building self-driving p |
-| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | 41,234 | Rust | Open-source Rust agent engine and terminal client for Codewhale, with  |
+| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 160,319 | TypeScript | A cross-platform desktop All-in-One assistant tool for Claude Code, Co |
+| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 119,210 | Python | Give your AI agent eyes to see the entire internet. Read & search Twit |
+| [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 109,859 | TypeScript | An open-source AI agent that brings the power of Gemini directly into  |
+| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | 81,365 | Python | A curated list of awesome Claude Skills, resources, and tools for cust |
+| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 51,281 | Python | Installable GitHub library of 1,935+ agentic skills for Claude Code, C |
+| [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) | 43,479 | TypeScript | 📨 The ultimate agentic social media scheduling tool 🤖 |
+| [PostHog/posthog](https://github.com/PostHog/posthog) | 41,475 | Python | :hedgehog: PostHog is the leading platform for building self-driving p |
+| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | 41,233 | Rust | Open-source Rust agent engine and terminal client for Codewhale, with  |
 | [Hmbown/CodeWhale](https://github.com/Hmbown/CodeWhale) | 40,829 | Rust | Open-source coding agent for your terminal, built in Rust and on a jou |
 | [mindsdb/mindshub](https://github.com/mindsdb/mindshub) | 39,913 | Makefile | Make AI do actual work. Swap the model anytime — keep everything you'v |
-| [mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) | 37,317 | Python | 734+ structured cybersecurity skills for AI agents · MITRE ATT&CK mapp |
-| [mksglu/context-mode](https://github.com/mksglu/context-mode) | 35,215 | TypeScript | MCP is the protocol for tool access. We're the virtualization layer fo |
-| [github/github-mcp-server](https://github.com/github/github-mcp-server) | 35,092 | Go | GitHub's official MCP Server |
-| [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) | 28,917 | Python | 🚀 The fast, Pythonic way to build MCP servers and clients. |
-| [pascalorg/editor](https://github.com/pascalorg/editor) | 26,098 | TypeScript | Open-source 3D architectural editor with a local CLI, MCP tools, and p |
-| [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | 23,542 | Python | AutoClip｜The open-source OpusClip alternative — local-first AI clippin |
+| [mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) | 37,356 | Python | 734+ structured cybersecurity skills for AI agents · MITRE ATT&CK mapp |
+| [mksglu/context-mode](https://github.com/mksglu/context-mode) | 35,654 | TypeScript | MCP is the protocol for tool access. We're the virtualization layer fo |
+| [github/github-mcp-server](https://github.com/github/github-mcp-server) | 35,112 | Go | GitHub's official MCP Server |
+| [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) | 28,930 | Python | 🚀 The fast, Pythonic way to build MCP servers and clients. |
+| [pascalorg/editor](https://github.com/pascalorg/editor) | 26,132 | TypeScript | Open-source 3D architectural editor with a local CLI, MCP tools, and p |
+| [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | 23,682 | Python | AutoClip｜The open-source OpusClip alternative — local-first AI clippin |
 | [jlowin/fastmcp](https://github.com/PrefectHQ/fastmcp) | 23,286 | Python | 🚀 The fast, Pythonic way to build MCP servers and clients. |
-| [Evil0ctal/Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API) | 21,825 | Python | 🚀 Self-hosted TikTok & Douyin scraper and no-watermark video downloade |
-| [rocketride-org/rocketride-server](https://github.com/rocketride-org/rocketride-server) | 19,900 | C++ | High-performance AI pipeline engine with a C++ core and 50+ Python-ext |
-| [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | 17,499 | TypeScript | A library of Agent Skills designed to work with the Stitch MCP server. |
-| [electerm/electerm](https://github.com/electerm/electerm) | 15,823 | JavaScript | 📻Terminal/ssh/sftp/ftp/telnet/serialport/RDP/VNC/Spice client(linux, m |
-| [yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) | 15,444 | Python | Convert documentation websites, GitHub repositories, and PDFs into Cla |
-| [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | 14,957 | TypeScript | Open-source AI coworkers that each get a computer of their own: a brow |
-| [tonhowtf/omniget](https://github.com/tonhowtf/omniget) | 14,890 | Rust | Udemy & Hotmart course downloader, YouTube downloader (yt-dlp GUI, 1,8 |
-| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 14,747 | Rust | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3 |
-| [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | 14,314 | Python | HexStrike AI MCP Agents is an advanced MCP server that lets AI agents  |
-| [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) | 14,293 | Python | AI quantitative trading platform for crypto, stocks, and forex with ba |
+| [Evil0ctal/Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API) | 21,849 | Python | 🚀 Self-hosted TikTok & Douyin scraper and no-watermark video downloade |
+| [rocketride-org/rocketride-server](https://github.com/rocketride-org/rocketride-server) | 19,897 | C++ | High-performance AI pipeline engine with a C++ core and 50+ Python-ext |
+| [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | 17,665 | TypeScript | A library of Agent Skills designed to work with the Stitch MCP server. |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 16,649 | Rust | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3 |
+| [electerm/electerm](https://github.com/electerm/electerm) | 15,830 | JavaScript | 📻Terminal/ssh/sftp/ftp/telnet/serialport/RDP/VNC/Spice client(linux, m |
+| [yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) | 15,470 | Python | Convert documentation websites, GitHub repositories, and PDFs into Cla |
+| [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | 15,023 | TypeScript | Open-source AI coworkers that each get a computer of their own: a brow |
+| [tonhowtf/omniget](https://github.com/tonhowtf/omniget) | 14,909 | Rust | Udemy & Hotmart course downloader, YouTube downloader (yt-dlp GUI, 1,8 |
+| [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | 14,338 | Python | HexStrike AI MCP Agents is an advanced MCP server that lets AI agents  |
+| [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) | 14,311 | Python | AI quantitative trading platform for crypto, stocks, and forex with ba |
 | [cyclotruc/gitingest](https://github.com/coderamp-labs/gitingest) | 14,048 | Python | Replace 'hub' with 'ingest' in any GitHub URL to get a prompt-friendly |
-| [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) | 12,983 | C++ | A lightweight, cross-platform remote desktop software with support for |
+| [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) | 13,243 | C++ | A lightweight, cross-platform remote desktop software with support for |
 | [superset-sh/superset](https://github.com/superset-sh/superset) | 12,840 | TypeScript | IDE for the AI Agents Era - Run an army of Claude Code, Codex, etc. on |
 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | 12,102 | Rust | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3 |
-| [cobusgreyling/loop-engineering](https://github.com/cobusgreyling/loop-engineering) | 11,898 | JavaScript | Practical patterns, starters & CLI tools for loop engineering with AI  |
+| [cobusgreyling/loop-engineering](https://github.com/cobusgreyling/loop-engineering) | 11,905 | JavaScript | Practical patterns, starters & CLI tools for loop engineering with AI  |
 | [morluto/rea](https://github.com/morluto/rea) | 11,640 | TypeScript | Reverse engineer anything with agents, from app behavior down to nativ |
-| [mobile-next/mobile-mcp](https://github.com/mobile-next/mobile-mcp) | 11,228 | TypeScript | Model Context Protocol Server for Mobile Automation and Scraping (iOS, |
-| [Agents365-ai/drawio-skill](https://github.com/Agents365-ai/drawio-skill) | 11,204 | Python | From text & real sources to maintainable .drawio architecture models:  |
-| [wonderwhy-er/DesktopCommanderMCP](https://github.com/wonderwhy-er/DesktopCommanderMCP) | 10,584 | TypeScript | This is MCP server for Claude that gives it terminal control, file sys |
-| [superdesigndev/treg](https://github.com/superdesigndev/treg) | 10,575 | Python | OpenRouter for agent tools. Join community here: https://discord.gg/6m |
-| [maximhq/bifrost](https://github.com/maximhq/bifrost) | 10,319 | Go | Fastest enterprise AI gateway (50x faster than LiteLLM) with adaptive  |
-| [rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder) | 10,115 | Python | Point Claude at any game. Skills, tools and the fal MCP that let Claud |
+| [mobile-next/mobile-mcp](https://github.com/mobile-next/mobile-mcp) | 11,255 | TypeScript | Model Context Protocol Server for Mobile Automation and Scraping (iOS, |
+| [Agents365-ai/drawio-skill](https://github.com/Agents365-ai/drawio-skill) | 11,230 | Python | From text & real sources to maintainable .drawio architecture models:  |
+| [superdesigndev/treg](https://github.com/superdesigndev/treg) | 10,632 | Python | OpenRouter for agent tools. Join community here: https://discord.gg/6m |
+| [wonderwhy-er/DesktopCommanderMCP](https://github.com/wonderwhy-er/DesktopCommanderMCP) | 10,594 | TypeScript | This is MCP server for Claude that gives it terminal control, file sys |
+| [maximhq/bifrost](https://github.com/maximhq/bifrost) | 10,335 | Go | Fastest enterprise AI gateway (50x faster than LiteLLM) with adaptive  |
+| [rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder) | 10,138 | Python | Point Claude at any game. Skills, tools and the fal MCP that let Claud |
 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | 9,836 | Rust | Rewrite your whole app in Rust, one piece at a time, checked against t |
 
 ---
@@ -270,45 +270,45 @@
 | Project | ⭐ | Language | Description |
 |---------|---:|:--------:|-------------|
 | [browser-use/browser-use](https://github.com/browser-use/browser-use) | 118,050 | Python | Open-source Python library for AI browser agents, plus Browser Use Clo |
-| [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | 108,644 | Python | 🕷️ An adaptive Web Scraping framework that handles everything from a s |
-| [ruvnet/RuView](https://github.com/ruvnet/RuView) | 106,612 | Rust | π RuView turns commodity WiFi signals into real-time spatial intellige |
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 97,779 | TypeScript | Write HTML. Render video. Built for agents. |
-| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 62,593 | TypeScript | Chrome DevTools for coding agents |
-| [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | 40,813 | TypeScript | Playwright MCP server |
-| [bytedance/UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop) | 39,612 | TypeScript | The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI  |
-| [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) | 36,301 | Python | Best and simplest tool for website change detection, web page monitori |
-| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | 32,990 | JavaScript | Make Any Website your CLI & automate your logged-in Chrome for AI agen |
+| [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | 108,849 | Python | 🕷️ An adaptive Web Scraping framework that handles everything from a s |
+| [ruvnet/RuView](https://github.com/ruvnet/RuView) | 106,750 | Rust | π RuView turns commodity WiFi signals into real-time spatial intellige |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 98,186 | TypeScript | Write HTML. Render video. Built for agents. |
+| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 63,233 | TypeScript | Chrome DevTools for coding agents |
+| [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | 40,865 | TypeScript | Playwright MCP server |
+| [bytedance/UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop) | 39,608 | TypeScript | The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI  |
+| [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) | 36,317 | Python | Best and simplest tool for website change detection, web page monitori |
+| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | 33,068 | JavaScript | Make Any Website your CLI & automate your logged-in Chrome for AI agen |
 | [feder-cr/aihawk_mcp_server](https://github.com/feder-cr/aihawk_mcp_server) | 31,623 | Python | Anti-detect agentic stealth browser: undetected browsing, browser auto |
 | [feder-cr/AIHawk](https://github.com/feder-cr/AIHawk) | 31,614 | Python | Open-source AI browser agent for web automation: a web browsing agent  |
-| [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) | 31,118 | Python | An autonomous agent that conducts deep research on any data using any  |
+| [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) | 31,129 | Python | An autonomous agent that conducts deep research on any data using any  |
 | [feder-cr/Jobs_Applier_AI_Agent_AIHawk](https://github.com/feder-cr/Jobs_Applier_AI_Agent_AIHawk) | 30,301 | - | Open source AI job application toolkit in Python: generate a resume an |
-| [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) | 19,990 | TypeScript | The Apify MCP server enables your AI agents to extract data from socia |
-| [browser-use/browser-harness](https://github.com/browser-use/browser-harness) | 19,429 | Python | Let Claude Code, Codex or Cursor use your real Chrome, logged in as yo |
-| [miuuyy/codex-chatgpt-web](https://github.com/miuuyy/codex-chatgpt-web) | 16,131 | TypeScript | Use ChatGPT Web (including Pro) as a native model in the Codex app — w |
-| [casdoor/casdoor](https://github.com/casdoor/casdoor) | 15,060 | Go | An open-source AI-first Identity and Access Management (IAM) /AI MCP g |
+| [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) | 20,172 | TypeScript | The Apify MCP server enables your AI agents to extract data from socia |
+| [browser-use/browser-harness](https://github.com/browser-use/browser-harness) | 19,438 | Python | Let Claude Code, Codex or Cursor use your real Chrome, logged in as yo |
+| [miuuyy/codex-chatgpt-web](https://github.com/miuuyy/codex-chatgpt-web) | 16,145 | TypeScript | Use ChatGPT Web (including Pro) as a native model in the Codex app — w |
+| [casdoor/casdoor](https://github.com/casdoor/casdoor) | 15,067 | Go | An open-source AI-first Identity and Access Management (IAM) /AI MCP g |
 | [seleniumbase/SeleniumBase](https://github.com/seleniumbase/SeleniumBase) | 13,318 | Python | Browser automation, web scraping, and testing. CDP Mode provides a Ste |
-| [hangwin/mcp-chrome](https://github.com/hangwin/mcp-chrome) | 12,578 | TypeScript | Chrome MCP Server is a Chrome extension-based Model Context Protocol ( |
+| [hangwin/mcp-chrome](https://github.com/hangwin/mcp-chrome) | 12,579 | TypeScript | Chrome MCP Server is a Chrome extension-based Model Context Protocol ( |
 | [Ryze-AI-Adgent/open-seo-mcp-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills) | 10,773 | Shell | Open-source SEO + GEO skills for Claude on your real GSC/GA4/ads data. |
-| [Ryze-AI-Adgent/marketing-engineering-skills](https://github.com/Ryze-AI-Adgent/marketing-engineering-skills) | 9,277 | - | Claude skills for marketing: 49 free marketing skills for Claude Code  |
-| [irinabuht12-oss/google-ads-meta-ads-mcp](https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp) | 9,039 | - | Google Ads MCP server + Meta Ads MCP (Facebook Ads MCP) + GA4 + Search |
-| [gosom/google-maps-scraper](https://github.com/gosom/google-maps-scraper) | 8,703 | Go | Open-source Google Maps scraper for business listings. Export phone nu |
+| [Ryze-AI-Adgent/marketing-engineering-skills](https://github.com/Ryze-AI-Adgent/marketing-engineering-skills) | 9,284 | - | Claude skills for marketing: 49 free marketing skills for Claude Code  |
+| [irinabuht12-oss/google-ads-meta-ads-mcp](https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp) | 9,042 | - | Google Ads MCP server + Meta Ads MCP (Facebook Ads MCP) + GA4 + Search |
+| [gosom/google-maps-scraper](https://github.com/gosom/google-maps-scraper) | 8,722 | Go | Open-source Google Maps scraper for business listings. Export phone nu |
 | [irinabuht12-oss/marketing-skills](https://github.com/irinabuht12-oss/marketing-skills) | 8,564 | - | 48 free Claude marketing skills (Google Ads, Meta Ads, SEO, AI visibil |
-| [devlikeapro/waha](https://github.com/devlikeapro/waha) | 8,048 | TypeScript | WAHA - WhatsApp HTTP API (REST API) that you can configure in a click! |
-| [firecrawl/firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server) | 8,027 | JavaScript | 🔥 Official Firecrawl MCP Server - Adds powerful web scraping and searc |
-| [BrowserMCP/mcp](https://github.com/BrowserMCP/mcp) | 7,469 | TypeScript | Browser MCP is a Model Context Provider (MCP) server that allows AI ap |
-| [joeseesun/qiaomu-anything-to-notebooklm](https://github.com/joeseesun/qiaomu-anything-to-notebooklm) | 6,655 | Python | Claude Skill: Multi-source content processor for NotebookLM. Supports  |
-| [MinishLab/semble](https://github.com/MinishLab/semble) | 6,548 | Python | Fast and Accurate Code Search for Agents. Uses ~98% fewer tokens than  |
-| [netease-youdao/LobsterAI](https://github.com/netease-youdao/LobsterAI) | 6,262 | TypeScript | Open-source, desktop-grade AI agent that gets real work done — data an |
+| [devlikeapro/waha](https://github.com/devlikeapro/waha) | 8,055 | TypeScript | WAHA - WhatsApp HTTP API (REST API) that you can configure in a click! |
+| [firecrawl/firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server) | 8,037 | JavaScript | 🔥 Official Firecrawl MCP Server - Adds powerful web scraping and searc |
+| [BrowserMCP/mcp](https://github.com/BrowserMCP/mcp) | 7,470 | TypeScript | Browser MCP is a Model Context Provider (MCP) server that allows AI ap |
+| [joeseesun/qiaomu-anything-to-notebooklm](https://github.com/joeseesun/qiaomu-anything-to-notebooklm) | 6,661 | Python | Claude Skill: Multi-source content processor for NotebookLM. Supports  |
+| [MinishLab/semble](https://github.com/MinishLab/semble) | 6,555 | Python | Fast and Accurate Code Search for Agents. Uses ~98% fewer tokens than  |
+| [netease-youdao/LobsterAI](https://github.com/netease-youdao/LobsterAI) | 6,408 | TypeScript | Open-source, desktop-grade AI agent that gets real work done — data an |
 | [0xNyk/awesome-hermes-agent](https://github.com/0xNyk/awesome-hermes-agent) | 6,149 | - | Independent directory of useful skills, plugins, memory providers, too |
 | [asciimoo/hister](https://github.com/asciimoo/hister) | 5,959 | Go | Your own search engine |
 | [browsermcp/mcp](https://github.com/BrowserMCP/mcp) | 5,901 | TypeScript | Browser MCP is a Model Context Provider (MCP) server that allows AI ap |
-| [Appllama/appllama-skills](https://github.com/Appllama/appllama-skills) | 5,874 | - | A builder, not just a researcher. Agent skills that turn top-grossing  |
-| [executeautomation/mcp-playwright](https://github.com/executeautomation/mcp-playwright) | 5,686 | TypeScript | Playwright Model Context Protocol Server - Tool to automate Browsers a |
+| [Appllama/appllama-skills](https://github.com/Appllama/appllama-skills) | 5,894 | - | A builder, not just a researcher. Agent skills that turn top-grossing  |
+| [executeautomation/mcp-playwright](https://github.com/executeautomation/mcp-playwright) | 5,687 | TypeScript | Playwright Model Context Protocol Server - Tool to automate Browsers a |
 | [mendableai/firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server) | 5,632 | JavaScript | 🔥 Official Firecrawl MCP Server - Adds powerful web scraping and searc |
 | [KnockOutEZ/wigolo](https://github.com/KnockOutEZ/wigolo) | 5,581 | TypeScript | The go-to web for your AI coding agent — local-first search, fetch, cr |
-| [exa-labs/exa-mcp-server](https://github.com/exa-labs/exa-mcp-server) | 5,314 | TypeScript | Exa MCP for web search and web crawling! |
-| [jordan-gibbs/hyperresearch](https://github.com/jordan-gibbs/hyperresearch) | 5,303 | Python | Convert Claude Code or Codex into the most intelligent Deep Research A |
-| [Manavarya09/design-extract](https://github.com/Manavarya09/design-extract) | 5,300 | JavaScript | Extract any website's complete design system with one command. DTCG to |
+| [exa-labs/exa-mcp-server](https://github.com/exa-labs/exa-mcp-server) | 5,317 | TypeScript | Exa MCP for web search and web crawling! |
+| [jordan-gibbs/hyperresearch](https://github.com/jordan-gibbs/hyperresearch) | 5,310 | Python | Convert Claude Code or Codex into the most intelligent Deep Research A |
+| [Manavarya09/design-extract](https://github.com/Manavarya09/design-extract) | 5,301 | JavaScript | Extract any website's complete design system with one command. DTCG to |
 
 ---
 
@@ -316,19 +316,20 @@
 
 | Project | ⭐ | Language | Description |
 |---------|---:|:--------:|-------------|
-| [qier222/YesPlayMusic](https://github.com/qier222/YesPlayMusic) | 33,965 | C | A better-looking desktop music player for local files, media servers,  |
+| [qier222/YesPlayMusic](https://github.com/qier222/YesPlayMusic) | 33,993 | C | A better-looking desktop music player for local files, media servers,  |
 | [mickael-kerjean/filestash](https://github.com/mickael-kerjean/filestash) | 13,684 | JavaScript | :file_folder: File Management Platform / Universal Data Access Layer ( |
-| [vastsa/FileCodeBox](https://github.com/vastsa/FileCodeBox) | 8,863 | Python | 文件快递柜-匿名口令分享文本，文件，像拿快递一样取文件（FileCodeBox - File Express Cabinet - Anony |
-| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 7,117 | Rust | Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python,  |
+| [vastsa/FileCodeBox](https://github.com/vastsa/FileCodeBox) | 8,870 | Python | 文件快递柜-匿名口令分享文本，文件，像拿快递一样取文件（FileCodeBox - File Express Cabinet - Anony |
+| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 7,192 | Rust | Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python,  |
 | [strukto-ai/mirage](https://github.com/strukto-ai/mirage) | 4,028 | TypeScript | A virtual terminal and virtual filesystem for AI agents. Mount S3, Goo |
-| [openai/mcpfs](https://github.com/openai/mcpfs) | 3,478 | Rust | MCP Filesystem Tools |
-| [wzyn20051216/solidworks-automation-skill](https://github.com/wzyn20051216/solidworks-automation-skill) | 3,123 | Python | Reliable AI Skill + MCP toolkit for agent-driven desktop CAD automatio |
+| [openai/mcpfs](https://github.com/openai/mcpfs) | 3,627 | Rust | MCP Filesystem Tools |
+| [wzyn20051216/solidworks-automation-skill](https://github.com/wzyn20051216/solidworks-automation-skill) | 3,152 | Python | Reliable AI Skill + MCP toolkit for agent-driven desktop CAD automatio |
 | [rusq/slackdump](https://github.com/rusq/slackdump) | 2,875 | Go | Save or export your private and public Slack messages, threads, files, |
 | [chatmcp/mcpso](https://github.com/chatmcp/mcpso) | 2,124 | TypeScript | directory for Awesome MCP Servers |
-| [aklivity/zilla](https://github.com/aklivity/zilla) | 1,670 | Java | 🦎 A high-performance, multi-protocol gateway for Apache Kafka and AI.  |
-| [flohoeller/affectui](https://github.com/flohoeller/affectui) | 1,205 | TypeScript | UI for AI agents. React components for what agents do – agent trees, t |
-| [yuan278501381/Tools3000](https://github.com/yuan278501381/Tools3000) | 1,023 | C++ | Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): in |
-| [ZeroPointRepo/awesome-hermes-skills](https://github.com/ZeroPointRepo/awesome-hermes-skills) | 726 | - | Curated, install-ready directory for the Hermes Agent ecosystem (v0.20 |
+| [LingCore/WinShun](https://github.com/LingCore/WinShun) | 1,754 | C++ | Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word/Excel/PDF、剪贴板历史（代替 |
+| [aklivity/zilla](https://github.com/aklivity/zilla) | 1,669 | Java | 🦎 A high-performance, multi-protocol gateway for Apache Kafka and AI.  |
+| [flohoeller/affectui](https://github.com/flohoeller/affectui) | 1,214 | TypeScript | UI for AI agents. React components for what agents do – agent trees, t |
+| [yuan278501381/Tools3000](https://github.com/yuan278501381/Tools3000) | 1,127 | C++ | Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): in |
+| [ZeroPointRepo/awesome-hermes-skills](https://github.com/ZeroPointRepo/awesome-hermes-skills) | 728 | - | Curated, install-ready directory for the Hermes Agent ecosystem (v0.20 |
 | [mark3labs/mcp-filesystem-server](https://github.com/mark3labs/mcp-filesystem-server) | 699 | Go | Go server implementing Model Context Protocol (MCP) for filesystem ope |
 | [featureform/enrichmcp](https://github.com/featureform/enrichmcp) | 644 | Python | EnrichMCP is a python framework for building data driven MCP servers |
 | [tugcantopaloglu/godot-mcp](https://github.com/tugcantopaloglu/godot-mcp) | 557 | JavaScript | MCP server for full Godot 4.x engine control — 149 tools for AI-driven |
@@ -340,8 +341,8 @@
 | [ZSeven-W/dsh-android](https://github.com/ZSeven-W/dsh-android) | 380 | TypeScript | DeepSeek Harness plugin for Android — build, run, and interact with a  |
 | [salitronic/eda-agent](https://github.com/salitronic/eda-agent) | 378 | Python | Open-source MCP server that lets an AI drive a live session of Altium  |
 | [admica/FileScopeMCP](https://github.com/admica/FileScopeMCP) | 281 | HTML | Analyzes your codebase identifying important files based on dependency |
-| [piotr-agier/google-drive-mcp](https://github.com/piotr-agier/google-drive-mcp) | 247 | TypeScript | A Model Context Protocol (MCP) server that provides secure integration |
-| [RobLe3/cc-blender-skill](https://github.com/RobLe3/cc-blender-skill) | 235 | Python | Claude Code skill plugin: drive Blender 5.x like a senior 3D artist vi |
+| [piotr-agier/google-drive-mcp](https://github.com/piotr-agier/google-drive-mcp) | 248 | TypeScript | A Model Context Protocol (MCP) server that provides secure integration |
+| [RobLe3/cc-blender-skill](https://github.com/RobLe3/cc-blender-skill) | 237 | Python | Claude Code skill plugin: drive Blender 5.x like a senior 3D artist vi |
 | [8b-is/smart-tree](https://github.com/8b-is/smart-tree) | 229 | Rust | Smart Tree: not just a tree, a philosophy. A context-aware, AI-crafted |
 | [cnych/seo-mcp](https://github.com/cnych/seo-mcp) | 225 | Python | A free SEO tool MCP (Model Control Protocol) service based on Ahrefs d |
 | [flaviomartil/herdr-jev](https://github.com/flaviomartil/herdr-jev) | 225 | TypeScript | Jev-driven multi-model triage and Triad orchestration plugin for Herdr |
@@ -353,9 +354,8 @@
 | [jbeno/cursor-notebook-mcp](https://github.com/jbeno/cursor-notebook-mcp) | 157 | Python | Model Context Protocol (MCP) server designed to allow AI agents within |
 | [w0h1v/mcp-virustotal](https://github.com/w0h1v/mcp-virustotal) | 157 | TypeScript | MCP server for VirusTotal API — analyze URLs, files, IPs, and domains  |
 | [raullenchai/vnsh](https://github.com/raullenchai/vnsh) | 156 | TypeScript | The Ephemeral Dropbox for AI. Host-blind, client-side encrypted sharin |
-| [seehiong/blender-mcp-bridge](https://github.com/seehiong/blender-mcp-bridge) | 155 | Python | Automate Blender 3D modeling with AI via MCP — 93 tools for modeling,  |
+| [seehiong/blender-mcp-bridge](https://github.com/seehiong/blender-mcp-bridge) | 156 | Python | Automate Blender 3D modeling with AI via MCP — 93 tools for modeling,  |
 | [TrNgTien/vfs](https://github.com/TrNgTien/vfs) | 145 | Go | Reduce AI agent token usage by 98% via Virtual Function Signatures. MC |
-| [ever-works/awesome-mcp-servers](https://github.com/ever-works/awesome-mcp-servers) | 142 | - | A curated list of the best MCP Servers, featuring top solutions, libra |
 
 ---
 
@@ -363,45 +363,45 @@
 
 | Project | ⭐ | Language | Description |
 |---------|---:|:--------:|-------------|
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 319,869 | JavaScript | The agent harness performance optimization system. Skills, instincts,  |
-| [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 188,386 | Python | AutoGPT gives you a team of AI experts for research, content, sales, a |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 320,578 | JavaScript | The agent harness performance optimization system. Skills, instincts,  |
+| [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 188,417 | Python | AutoGPT gives you a team of AI experts for research, content, sales, a |
 | [affaan-m/everything-claude-code](https://github.com/affaan-m/everything-claude-code) | 186,213 | JavaScript | The agent harness performance optimization system. Skills, instincts,  |
-| [langgenius/dify](https://github.com/langgenius/dify) | 162,729 | TypeScript | Production-ready platform for agentic workflow development. |
-| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 158,885 | Python | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into |
+| [langgenius/dify](https://github.com/langgenius/dify) | 162,773 | TypeScript | Production-ready platform for agentic workflow development. |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 159,319 | Python | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into |
 | [open-webui/open-webui](https://github.com/open-webui/open-webui) | 125,426 | Python | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) |
-| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 120,631 | TypeScript | The open-source app everyone uses to manage agents at work |
-| [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 98,976 | - | A collection of MCP servers. |
-| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 93,117 | TypeScript | Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (1 |
-| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 91,727 | TypeScript | Real-time global intelligence dashboard. AI-powered news aggregation,  |
+| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 120,834 | TypeScript | The open-source app everyone uses to manage agents at work |
+| [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 99,007 | - | A collection of MCP servers. |
+| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 93,315 | TypeScript | Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (1 |
+| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 91,986 | TypeScript | Real-time global intelligence dashboard. AI-powered news aggregation,  |
 | [lobehub/lobehub](https://github.com/lobehub/lobehub) | 84,002 | TypeScript | The ultimate space for work and life — to find, build, and collaborate |
-| [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 83,627 | TypeScript | 🌊 The leading agent orchestration platform for Claude. Deploy intellig |
-| [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | 81,781 | Python | Compress tool outputs, logs, files, and RAG chunks before they reach t |
+| [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 83,995 | TypeScript | 🌊 The leading agent orchestration platform for Claude. Deploy intellig |
+| [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | 81,822 | Python | Compress tool outputs, logs, files, and RAG chunks before they reach t |
 | [diegosouzapw/OmniRoute](https://github.com/diegosouzapw/OmniRoute) | 79,174 | TypeScript | Never stop coding. The free AI gateway — one endpoint, 160+ providers, |
 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 74,020 | Python | RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG)  |
 | [lobehub/lobe-chat](https://github.com/lobehub/lobehub) | 72,885 | TypeScript | The ultimate space for work and life — to find, build, and collaborate |
-| [upstash/context7](https://github.com/upstash/context7) | 66,159 | TypeScript | Context7 MCP Server -- Up-to-date code documentation for LLMs and AI c |
-| [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar) | 64,236 | Python | ⭐AI-driven public opinion & trend monitor with multi-platform aggregat |
-| [zylon-ai/private-gpt](https://github.com/zylon-ai/private-gpt) | 57,672 | Python | Complete API layer for private AI applications on local models: RAG, s |
+| [upstash/context7](https://github.com/upstash/context7) | 66,204 | TypeScript | Context7 MCP Server -- Up-to-date code documentation for LLMs and AI c |
+| [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar) | 64,276 | Python | ⭐AI-driven public opinion & trend monitor with multi-platform aggregat |
+| [zylon-ai/private-gpt](https://github.com/zylon-ai/private-gpt) | 57,673 | Python | Complete API layer for private AI applications on local models: RAG, s |
 | [MemPalace/mempalace](https://github.com/MemPalace/mempalace) | 56,420 | Python | The best-benchmarked open-source AI memory system. And it's free. |
 | [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) | 55,268 | JavaScript | The all-in-one Desktop & Docker AI application with built-in RAG, AI a |
 | [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) | 53,121 | TypeScript | Your AI workspace for models, agents, and productivity. |
 | [aaif-goose/goose](https://github.com/aaif-goose/goose) | 50,223 | Rust | an open source, extensible AI agent that goes beyond code suggestions  |
 | [HKUDS/nanobot](https://github.com/HKUDS/nanobot) | 49,546 | Python | Ultra-lightweight, open-source, self-hosted personal AI agent framewor |
-| [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | 48,290 | Python | CowAgent (chatgpt-on-wechat) 是基于大模型的超级AI助理，能主动思考和任务规划、访问操作系统和外部资源、创造和执 |
-| [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | 48,186 | Python | Agentic IM Chatbot infrastructure that integrates lots of IM platforms |
-| [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) | 48,018 | TypeScript | Enhanced ChatGPT Clone: Features Agents, MCP, Skills, DeepSeek, Anthro |
+| [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | 48,296 | Python | CowAgent (chatgpt-on-wechat) 是基于大模型的超级AI助理，能主动思考和任务规划、访问操作系统和外部资源、创造和执 |
+| [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | 48,236 | Python | Agentic IM Chatbot infrastructure that integrates lots of IM platforms |
+| [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) | 48,057 | TypeScript | Enhanced ChatGPT Clone: Features Agents, MCP, Skills, DeepSeek, Anthro |
 | [upstash/context7-mcp](https://github.com/upstash/context7) | 47,411 | TypeScript | Context7 MCP Server -- Up-to-date code documentation for LLMs and AI c |
-| [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) | 46,491 | TypeScript | A one-of-a-kind resume builder that keeps your privacy in mind. Comple |
+| [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) | 46,528 | TypeScript | A one-of-a-kind resume builder that keeps your privacy in mind. Comple |
 | [danny-avila/LibreChat](https://github.com/danny-avila/LibreChat) | 44,756 | TypeScript | Enhanced ChatGPT Clone: Features Agents, MCP, DeepSeek, Anthropic, AWS |
 | [mudler/LocalAI](https://github.com/mudler/LocalAI) | 44,200 | Go | :robot: The free, Open Source alternative to OpenAI, Claude and others |
-| [wshobson/agents](https://github.com/wshobson/agents) | 43,374 | Python | Multi-harness agentic plugin marketplace for Claude Code, Codex CLI, C |
+| [wshobson/agents](https://github.com/wshobson/agents) | 43,411 | Python | Multi-harness agentic plugin marketplace for Claude Code, Codex CLI, C |
 | [zhayujie/chatgpt-on-wechat](https://github.com/zhayujie/chatgpt-on-wechat) | 42,968 | Python | CowAgent是基于大模型的超级AI助理，能主动思考和任务规划、访问操作系统和外部资源、创造和执行Skills、拥有长期记忆并不断成长。同 |
 | [chopratejas/headroom](https://github.com/chopratejas/headroom) | 42,874 | Python | The Context Optimization Layer for LLM Applications |
 | [reactive-resume/app](https://github.com/reactive-resume/app) | 42,468 | TypeScript | A one-of-a-kind resume builder that keeps your privacy in mind. Comple |
 | [amruthpillai/reactive-resume](https://github.com/amruthpillai/reactive-resume) | 42,413 | TypeScript | A one-of-a-kind resume builder that keeps your privacy in mind. Comple |
-| [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | 40,814 | TypeScript | ⌥  AI Coding agent for the terminal — hash-anchored edits, optimized t |
-| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | 38,018 | Python | Community plugin to control Blender 3D with any LLM of your choice |
-| [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) | 37,465 | TypeScript | Draw and edit draw.io diagrams by chatting with an AI. Web app, deskto |
+| [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | 40,897 | TypeScript | ⌥  AI Coding agent for the terminal — hash-anchored edits, optimized t |
+| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | 38,177 | Python | Community plugin to control Blender 3D with any LLM of your choice |
+| [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) | 37,493 | TypeScript | Draw and edit draw.io diagrams by chatting with an AI. Web app, deskto |
 | [BerriAI/litellm](https://github.com/BerriAI/litellm) | 37,459 | Python | Python SDK, Proxy Server (AI Gateway) to call 100+ LLM APIs in OpenAI  |
 
 ---
@@ -411,11 +411,11 @@
 | Project | ⭐ | Language | Description |
 |---------|---:|:--------:|-------------|
 | [Anil-matcha/open-agent-email](https://github.com/Anil-matcha/open-agent-email) | 2,140 | Python | Open-source email infrastructure for AI agents: secure inboxes, REST a |
-| [KroMiose/nekro-agent](https://github.com/KroMiose/nekro-agent) | 1,181 | Python | NekroAgent 是一个面向多人互动场景的跨平台 Agent 框架，集 Claude Code 沙盒执行、工作区编排、长期记忆、结构化  |
-| [TryCaspian/caspian-sdk](https://github.com/TryCaspian/caspian-sdk) | 969 | Python | One identity for your AI agent across Slack, Discord, Telegram, WhatsA |
-| [InditexTech/mcp-teams-server](https://github.com/InditexTech/mcp-teams-server) | 471 | Python | An MCP (Model Context Protocol) server implementation for Microsoft Te |
+| [KroMiose/nekro-agent](https://github.com/KroMiose/nekro-agent) | 1,182 | Python | NekroAgent 是一个面向多人互动场景的跨平台 Agent 框架，集 Claude Code 沙盒执行、工作区编排、长期记忆、结构化  |
+| [TryCaspian/caspian-sdk](https://github.com/TryCaspian/caspian-sdk) | 968 | Python | One identity for your AI agent across Slack, Discord, Telegram, WhatsA |
+| [InditexTech/mcp-teams-server](https://github.com/InditexTech/mcp-teams-server) | 472 | Python | An MCP (Model Context Protocol) server implementation for Microsoft Te |
 | [Wh1isper/mcp-email-server](https://github.com/Wh1isper/mcp-email-server) | 432 | Python | Full-featured, multi-account MCP email server for Windows, macOS, and  |
-| [GuqierMcl/MailX](https://github.com/GuqierMcl/MailX) | 269 | Rust | The local-first, AI-native email client—lightweight, fast, and built t |
+| [GuqierMcl/MailX](https://github.com/GuqierMcl/MailX) | 283 | Rust | The local-first, AI-native email client—lightweight, fast, and built t |
 | [gebruder/wirken](https://github.com/gebruder/wirken) | 223 | Rust | Secure AI agent gateway. 8 LLM providers, 6 channels, MCP, SIEM forwar |
 | [tokencanopy/e2a](https://github.com/tokencanopy/e2a) | 185 | Go | The first open source email gateway for AI agents — SPF/DKIM verified  |
 | [v-3/discordmcp](https://github.com/v-3/discordmcp) | 177 | TypeScript | Discord MCP Server for Claude Integration |
@@ -440,17 +440,17 @@
 
 | Project | ⭐ | Language | Description |
 |---------|---:|:--------:|-------------|
-| [MarkusPfundstein/mcp-obsidian](https://github.com/MarkusPfundstein/mcp-obsidian) | 4,572 | Python | MCP server that interacts with Obsidian via the Obsidian rest API comm |
-| [coddingtonbear/obsidian-local-rest-api](https://github.com/coddingtonbear/obsidian-local-rest-api) | 3,265 | TypeScript | A secure REST API and Model Context Protocol (MCP) server for your vau |
+| [MarkusPfundstein/mcp-obsidian](https://github.com/MarkusPfundstein/mcp-obsidian) | 4,574 | Python | MCP server that interacts with Obsidian via the Obsidian rest API comm |
+| [coddingtonbear/obsidian-local-rest-api](https://github.com/coddingtonbear/obsidian-local-rest-api) | 3,271 | TypeScript | A secure REST API and Model Context Protocol (MCP) server for your vau |
 | [suekou/mcp-notion-server](https://github.com/suekou/mcp-notion-server) | 926 | TypeScript |  |
-| [infiolab/infio-copilot](https://github.com/infiolab/infio-copilot) | 658 | TypeScript | A Cursor-inspired AI assistant for Obsidian that offers smart autocomp |
+| [infiolab/infio-copilot](https://github.com/infiolab/infio-copilot) | 657 | TypeScript | A Cursor-inspired AI assistant for Obsidian that offers smart autocomp |
 | [StevenStavrakis/obsidian-mcp](https://github.com/StevenStavrakis/obsidian-mcp) | 652 | TypeScript | A simple MCP server for Obsidian |
 | [opendatalab/MinerU-Document-Explorer](https://github.com/opendatalab/MinerU-Document-Explorer) | 634 | TypeScript | Agent-native knowledge engine with MCP tools for document indexing, wi |
 | [vivekVells/mcp-pandoc](https://github.com/vivekVells/mcp-pandoc) | 505 | Python | MCP server for document format conversion using pandoc. |
 | [delorenj/mcp-server-trello](https://github.com/delorenj/mcp-server-trello) | 448 | TypeScript | A Model Context Protocol (MCP) server that provides tools for interact |
 | [abhiz123/todoist-mcp-server](https://github.com/abhiz123/todoist-mcp-server) | 389 | JavaScript | MCP server for Todoist integration enabling natural language task mana |
 | [iansinnott/obsidian-claude-code-mcp](https://github.com/iansinnott/obsidian-claude-code-mcp) | 367 | TypeScript | Connect Claude Code and other AI tools to your Obsidian notes using Mo |
-| [romenkova/doska](https://github.com/romenkova/doska) | 355 | TypeScript | Doska is a clean, local-first kanban app with a Markdown editor and op |
+| [romenkova/doska](https://github.com/romenkova/doska) | 356 | TypeScript | Doska is a clean, local-first kanban app with a Markdown editor and op |
 | [newtype-01/obsidian-mcp](https://github.com/newtype-01/obsidian-mcp) | 309 | JavaScript | Obsidian MCP (Model Context Protocol) Server |
 | [KonghaYao/peri](https://github.com/KonghaYao/peri) | 257 | Rust | Lightweight (14MB) ACP-first Agent, Claude Code Plugin compatible, ful |
 | [FradSer/mcp-server-apple-events](https://github.com/FradSer/mcp-server-apple-events) | 247 | TypeScript | MCP server providing native macOS integration with Apple Reminders and |
@@ -483,27 +483,27 @@
 
 | Project | ⭐ | Language | Description |
 |---------|---:|:--------:|-------------|
-| [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata) | 15,995 | TypeScript | OpenMetadata is a unified metadata platform for data discovery, data o |
+| [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata) | 16,003 | TypeScript | OpenMetadata is a unified metadata platform for data discovery, data o |
 | [Zipstack/unstract](https://github.com/Zipstack/unstract) | 7,506 | Python | LLM-Driven Extraction of Unstructured Data — Built for API Deployments |
 | [AhmadHassan-BTed/Jantt](https://github.com/AhmadHassan-BTed/Jantt) | 6,231 | TypeScript | Create interactive Gantt charts with AI — no code required, free forev |
-| [dagucloud/dagu](https://github.com/dagucloud/dagu) | 4,786 | Go | Lightweight, powerful workflow engine built in a single binary with We |
-| [microsoft/flint-chart](https://github.com/microsoft/flint-chart) | 4,636 | TypeScript | 🪄 Flint is a visualization language that lets AI agents reliably creat |
+| [dagucloud/dagu](https://github.com/dagucloud/dagu) | 4,797 | Go | Lightweight, powerful workflow engine built in a single binary with We |
+| [microsoft/flint-chart](https://github.com/microsoft/flint-chart) | 4,639 | TypeScript | 🪄 Flint is a visualization language that lets AI agents reliably creat |
 | [mckinsey/vizro](https://github.com/mckinsey/vizro) | 3,584 | Python | Vizro is a low-code toolkit for building high-quality data visualizati |
-| [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) | 2,829 | HTML | 56 open-source skills that teach your AI coding agent to make motion g |
-| [appeeky/aso-skills](https://github.com/appeeky/aso-skills) | 2,384 | MDX | AI agent skills for App Store Optimization (ASO) and app marketing. Bu |
+| [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) | 2,875 | HTML | 56 open-source skills that teach your AI coding agent to make motion g |
+| [appeeky/aso-skills](https://github.com/appeeky/aso-skills) | 2,396 | MDX | AI agent skills for App Store Optimization (ASO) and app marketing. Bu |
 | [julien040/anyquery](https://github.com/julien040/anyquery) | 1,797 | Go | Query anything (GitHub, Notion, +40 more) with SQL and let LLMs (ChatG |
-| [slothflowlabs/duckle](https://github.com/slothflowlabs/duckle) | 1,577 | Rust | Open-source self-hosted ETL and ELT tool on DuckDB. Low-code visual da |
+| [slothflowlabs/duckle](https://github.com/slothflowlabs/duckle) | 1,579 | Rust | Open-source self-hosted ETL and ELT tool on DuckDB. Low-code visual da |
 | [negokaz/excel-mcp-server](https://github.com/negokaz/excel-mcp-server) | 1,047 | Go | A Model Context Protocol (MCP) server that reads and writes MS Excel d |
 | [artokun/comfyui-mcp](https://github.com/artokun/comfyui-mcp) | 994 | TypeScript | ComfyUI MCP server + Claude Code plugin — workflow execution, visualiz |
 | [cohnen/mcp-google-ads](https://github.com/cohnen/mcp-google-ads) | 730 | Python | An MCP tool that connects Google Ads with Claude AI/Cursor and others, |
 | [dbt-labs/dbt-mcp](https://github.com/dbt-labs/dbt-mcp) | 626 | Python | A MCP (Model Context Protocol) server for interacting with dbt. |
-| [toolsdk-ai/toolsdk-mcp-registry](https://github.com/toolsdk-ai/toolsdk-mcp-registry) | 531 | TypeScript | MCPSDK.dev(ToolSDK.ai)'s Awesome MCP Servers and Packages Registry and |
-| [secondsky/sap-skills](https://github.com/secondsky/sap-skills) | 518 | JavaScript | Production-ready plugins for SAP development with AI coding assistants |
+| [toolsdk-ai/toolsdk-mcp-registry](https://github.com/toolsdk-ai/toolsdk-mcp-registry) | 552 | TypeScript | MCPSDK.dev(ToolSDK.ai)'s Awesome MCP Servers and Packages Registry and |
+| [secondsky/sap-skills](https://github.com/secondsky/sap-skills) | 519 | JavaScript | Production-ready plugins for SAP development with AI coding assistants |
 | [ZubeidHendricks/youtube-mcp-server](https://github.com/ZubeidHendricks/youtube-mcp-server) | 450 | TypeScript | MCP Server for YouTube API, enabling video management, Shorts creation |
 | [cisco-open/network-sketcher](https://github.com/cisco-open/network-sketcher) | 427 | Python | Network Sketcher is an AI-ready network design tool with Local MCP, On |
-| [joenorton/comfyui-mcp-server](https://github.com/joenorton/comfyui-mcp-server) | 411 | Python | lightweight Python-based MCP (Model Context Protocol) server for local |
+| [joenorton/comfyui-mcp-server](https://github.com/joenorton/comfyui-mcp-server) | 412 | Python | lightweight Python-based MCP (Model Context Protocol) server for local |
 | [ryaker/outlook-mcp](https://github.com/ryaker/outlook-mcp) | 316 | JavaScript | MCP server for Claude to access Outlook data via Microsoft Graph API |
-| [ThHanke/ontosphere](https://github.com/ThHanke/ontosphere) | 280 | TypeScript | Browser-based RDF/ontology knowledge graph editor — load RDF from file |
+| [ThHanke/ontosphere](https://github.com/ThHanke/ontosphere) | 281 | TypeScript | Browser-based RDF/ontology knowledge graph editor — load RDF from file |
 | [darjeeling/awesome-mcp-korea](https://github.com/darjeeling/awesome-mcp-korea) | 270 | - | A curated list of MCP servers for the Korean market, including legal,  |
 | [surendranb/google-analytics-mcp](https://github.com/surendranb/google-analytics-mcp) | 242 | Python | Google Analytics 4 MCP Server for Claude, Cursor, Windsurf etc - Acces |
 | [sv-grid/sv-grid](https://github.com/sv-grid/sv-grid) | 214 | TypeScript | Native Svelte 5 data grid. Headless-first engine + drop-in render comp |
@@ -515,7 +515,7 @@
 | [firenook-dev/firenook](https://github.com/firenook-dev/firenook) | 115 | TypeScript | A faster drop-in replacement for the Firebase Local Emulator Suite: ke |
 | [FtShare-Lab/FtShare-python-sdk](https://github.com/FtShare-Lab/FtShare-python-sdk) | 114 | Python | FtShare financial data Python SDK｜通过 Python 和 pandas 接入基础金融数据与 FtShare |
 | [garethbeaumo/originlab-mcp](https://github.com/garethbeaumo/originlab-mcp) | 104 | Python | MCP Server for OriginLab  Control OriginLab with natural language thro |
-| [hanlulong/openecon-data](https://github.com/hanlulong/openecon-data) | 99 | Python | Give your AI agent accurate economic data. 330K indicators from FRED,  |
+| [hanlulong/openecon-data](https://github.com/hanlulong/openecon-data) | 101 | Python | Give your AI agent accurate economic data. 330K indicators from FRED,  |
 | [win4r/codebase-memory-mcp-pro](https://github.com/win4r/codebase-memory-mcp-pro) | 98 | C | Community fork of DeusData/codebase-memory-mcp (MIT) — incremental-rei |
 | [FROWNINGdev/django-orm-lens](https://github.com/FROWNINGdev/django-orm-lens) | 96 | Python | Free, MIT alternative to paid Django schema review. Blast radius on ev |
 | [QuantGeekDev/coincap-mcp](https://github.com/QuantGeekDev/coincap-mcp) | 90 | TypeScript | A coincap mcp server to access crypto data from coincap API |
@@ -530,20 +530,20 @@
 
 | Project | ⭐ | Language | Description |
 |---------|---:|:--------:|-------------|
-| [ory/hydra](https://github.com/ory/hydra) | 17,711 | Go | Internet-scale OpenID Certified™ OpenID Connect and OAuth2.1 provider  |
+| [ory/hydra](https://github.com/ory/hydra) | 17,712 | Go | Internet-scale OpenID Certified™ OpenID Connect and OAuth2.1 provider  |
 | [wgpsec/ENScan_GO](https://github.com/wgpsec/ENScan_GO) | 4,615 | Go | 一款基于各大企业信息API的工具，解决在遇到的各种针对国内企业信息收集难题。一键收集控股公司ICP备案、APP、小程序、微信公众号等信息聚合 |
 | [onecli/onecli](https://github.com/onecli/onecli) | 3,112 | TypeScript | Open-source credential gateway with a built-in vault. give your AI age |
-| [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) | 1,073 | Rust | Find the holes before someone else does. A fast, 100% Rust vulnerabili |
-| [solongate/agent-security](https://github.com/solongate/agent-security) | 689 | Go | Local-first, open-source security gateway for AI coding agents. Enforc |
+| [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) | 1,103 | Rust | Find the holes before someone else does. A fast, 100% Rust vulnerabili |
+| [solongate/agent-security](https://github.com/solongate/agent-security) | 691 | Go | Local-first, open-source security gateway for AI coding agents. Enforc |
 | [apache/casbin-gateway](https://github.com/apache/casbin-gateway) | 656 | Go | Casbin AI & MCP security gateway for HTTP, online demo: https://door.c |
 | [semgrep/mcp](https://github.com/semgrep/mcp) | 639 | Python | A MCP server for using Semgrep to scan code for security vulnerabiliti |
 | [casbin/caswaf](https://github.com/casbin/caswaf) | 555 | Go | Casbin AI & MCP security gateway for HTTP, online demo: https://door.c |
 | [casbin/casbin-gateway](https://github.com/casbin/casbin-gateway) | 555 | Go | Casbin AI & MCP security gateway for HTTP, online demo: https://door.c |
 | [duriantaco/skylos](https://github.com/duriantaco/skylos) | 422 | Python | High-precision Python SAST & Dead Code Remover. Finds unused functions |
 | [Ta0ing/MCP-SecurityTools](https://github.com/Ta0ing/MCP-SecurityTools) | 408 | Go | MCP-SecurityTools 是一个专注于收录和更新网络安全领域 MCP 的开源项目，旨在汇总、整理和优化各类与 MCP 相关的安全工 |
+| [kaijiabo/open-sunsama](https://github.com/kaijiabo/open-sunsama) | 214 | TypeScript | Open-source daily planner & time-blocking alternative to Sunsama, Moti |
 | [chaitin/OctoBus](https://github.com/chaitin/OctoBus) | 213 | JavaScript | A secure local gateway for AI agents to reliably call approved enterpr |
 | [hyprmcp/jetski](https://github.com/hyprmcp/jetski) | 212 | TypeScript | Authentication, analytics, and prompt visibility for MCP servers with  |
-| [kaijiabo/open-sunsama](https://github.com/kaijiabo/open-sunsama) | 212 | TypeScript | Open-source daily planner & time-blocking alternative to Sunsama, Moti |
 | [sigbit/mcp-auth-proxy](https://github.com/sigbit/mcp-auth-proxy) | 199 | Go | MCP Auth Proxy is a secure OAuth 2.1 authentication proxy for Model Co |
 | [jimprosser/obsidian-web-mcp](https://github.com/jimprosser/obsidian-web-mcp) | 192 | Python | Secure remote MCP server for Obsidian vaults -- access your notes from |
 | [freema/openclaw-mcp](https://github.com/freema/openclaw-mcp) | 187 | TypeScript | 🦞 MCP server for OpenClaw - secure bridge between Claude.ai and your s |
@@ -551,13 +551,13 @@
 | [agent-passport-system/agent-passport-system](https://github.com/agent-passport-system/agent-passport-system) | 157 | TypeScript | Open AI agent governance protocol. Cryptographic identity, delegated a |
 | [aws-solutions-library-samples/guidance-for-deploying-model-context-protocol-servers-on-aws](https://github.com/aws-solutions-library-samples/guidance-for-deploying-model-context-protocol-servers-on-aws) | 147 | TypeScript | This Guidance demonstrates how to securely run Model Context Protocol  |
 | [cerberauth/awesome-openid-connect](https://github.com/cerberauth/awesome-openid-connect) | 137 | HTML | OpenID Connect, the authentication protocol and identity layer on top  |
+| [cunninghamcard-bit/gemini-workspace](https://github.com/cunninghamcard-bit/gemini-workspace) | 133 | TypeScript | Gemini Web AGY MCP server with OAuth 2.1, deterministic local tools, C |
 | [BurtTheCoder/mcp-virustotal](https://github.com/BurtTheCoder/mcp-virustotal) | 131 | TypeScript | A Model Context Protocol (MCP) server for querying the VirusTotal API. |
-| [cunninghamcard-bit/gemini-workspace](https://github.com/cunninghamcard-bit/gemini-workspace) | 130 | TypeScript | Gemini Web AGY MCP server with OAuth 2.1, deterministic local tools, C |
 | [aikts/yandex-tracker-mcp](https://github.com/aikts/yandex-tracker-mcp) | 127 | Python | Yandex Tracker MCP Server with OAuth2 support |
-| [JoasASantos/awesome-cybersecurity-MCP](https://github.com/JoasASantos/awesome-cybersecurity-MCP) | 117 | - |  |
+| [JoasASantos/awesome-cybersecurity-MCP](https://github.com/JoasASantos/awesome-cybersecurity-MCP) | 118 | - |  |
 | [mathematic-inc/earl](https://github.com/mathematic-inc/earl) | 115 | Rust | Secure CLI proxy for AI agents — HCL-defined operation templates with  |
 | [akutishevsky/nutrition-mcp](https://github.com/akutishevsky/nutrition-mcp) | 115 | TypeScript | A remote MCP server for personal nutrition tracking — log meals, track |
-| [agentrhq/authsome](https://github.com/agentrhq/authsome) | 111 | Python | Credential gateway for AI agents. Log in once via Oauth2 or API Key. E |
+| [agentrhq/authsome](https://github.com/agentrhq/authsome) | 112 | Python | Credential gateway for AI agents. Log in once via Oauth2 or API Key. E |
 | [MorDavid/awesome-cyber-security-mcp](https://github.com/MorDavid/awesome-cyber-security-mcp) | 109 | - |  |
 | [Harzva/chatgpt2localbridge](https://github.com/Harzva/chatgpt2localbridge) | 108 | Swift | Codex/ChatGPT plugin app and OAuth MCP connector for approved local wo |
 | [NapthaAI/http-oauth-mcp-server](https://github.com/NapthaAI/http-oauth-mcp-server) | 105 | TypeScript | Remote MCP server (SEE + Streamable HTTP) implementing the MCP spec's  |
@@ -569,7 +569,7 @@
 | [avivgerz-hue/vibe-shield](https://github.com/avivgerz-hue/vibe-shield) | 86 | TypeScript | 92-rule static security scanner (SAST), secret detector, Supabase RLS  |
 | [itmaaa/mcp-proxy](https://github.com/itmaaa/mcp-proxy) | 76 | Go | Turn OpenAPI/Swagger services into managed MCP tools with a dashboard, |
 | [superdesigndev/tools-registry](https://github.com/superdesigndev/tools-registry) | 64 | Python | Shared Skill & Secret vault for your team and agents, without leaking  |
-| [atrawog/mcp-oauth-gateway](https://github.com/atrawog/mcp-oauth-gateway) | 60 | Python | An OAuth 2.1 Authorization Server that adds authentication to any MCP  |
+| [atrawog/mcp-oauth-gateway](https://github.com/atrawog/mcp-oauth-gateway) | 61 | Python | An OAuth 2.1 Authorization Server that adds authentication to any MCP  |
 
 ---
 
@@ -578,45 +578,45 @@
 | Project | ⭐ | Language | Description |
 |---------|---:|:--------:|-------------|
 | [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) | 29,680 | C++ | An MCP-based chatbot | 一个基于MCP的聊天机器人 |
-| [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | 23,363 | TypeScript | A MCP for Claude Desktop / Claude Code / Windsurf / Cursor to build n8 |
-| [xpzouying/xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) | 17,628 | Go | MCP for xiaohongshu.com |
-| [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP) | 12,211 | Java | MCP Server for Ghidra |
+| [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | 23,369 | TypeScript | A MCP for Claude Desktop / Claude Code / Windsurf / Cursor to build n8 |
+| [xpzouying/xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) | 17,645 | Go | MCP for xiaohongshu.com |
+| [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP) | 12,218 | Java | MCP Server for Ghidra |
 | [golang/tools](https://github.com/golang/tools) | 7,898 | Go | [mirror] Go Tools |
-| [punkpeye/awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers) | 5,262 | - | A collection of remote MCP servers. |
-| [wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-servers) | 4,422 | - | A curated list of Model Context Protocol (MCP) servers |
+| [punkpeye/awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers) | 5,334 | - | A collection of remote MCP servers. |
+| [wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-servers) | 4,423 | - | A curated list of Model Context Protocol (MCP) servers |
 | [leerob/directories](https://github.com/leerob/directories) | 3,929 | TypeScript | Find rules and MCP servers |
 | [cursor/community-plugins](https://github.com/cursor/community-plugins) | 3,929 | TypeScript | Find rules and MCP servers |
-| [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) | 3,746 | Go | MCP server for Grafana |
-| [neka-nat/freecad-mcp](https://github.com/neka-nat/freecad-mcp) | 3,669 | Python | FreeCAD MCP(Model Context Protocol) server |
-| [punkpeye/fastmcp](https://github.com/punkpeye/fastmcp) | 3,291 | TypeScript | A TypeScript framework for building MCP servers. |
+| [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) | 3,750 | Go | MCP server for Grafana |
+| [neka-nat/freecad-mcp](https://github.com/neka-nat/freecad-mcp) | 3,686 | Python | FreeCAD MCP(Model Context Protocol) server |
+| [punkpeye/fastmcp](https://github.com/punkpeye/fastmcp) | 3,292 | TypeScript | A TypeScript framework for building MCP servers. |
 | [punkpeye/vitemcp](https://github.com/punkpeye/vitemcp) | 3,056 | TypeScript | A TypeScript framework for building MCP servers. |
-| [rohitg00/awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) | 2,902 | JavaScript | The most comprehensive toolkit for Claude Code -- 135 agents, 35 curat |
+| [rohitg00/awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) | 2,904 | JavaScript | The most comprehensive toolkit for Claude Code -- 135 agents, 35 curat |
+| [samanhappy/mcphub](https://github.com/samanhappy/mcphub) | 2,859 | TypeScript | A unified hub for centrally managing and dynamically orchestrating mul |
 | [sparfenyuk/mcp-proxy](https://github.com/sparfenyuk/mcp-proxy) | 2,858 | Python | A bridge between Streamable HTTP and stdio MCP transports |
-| [samanhappy/mcphub](https://github.com/samanhappy/mcphub) | 2,851 | TypeScript | A unified hub for centrally managing and dynamically orchestrating mul |
-| [cbrock84/headcount](https://github.com/cbrock84/headcount) | 2,617 | Markdown | An agent organization for Claude Code, structured as a company — 15+ d |
+| [cbrock84/headcount](https://github.com/cbrock84/headcount) | 2,622 | Markdown | An agent organization for Claude Code, structured as a company — 15+ d |
 | [mksglu/claude-context-mode](https://github.com/mksglu/claude-context-mode) | 2,558 | JavaScript | Stop losing context to large outputs. |
-| [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide) | 2,508 | JavaScript | A guide on how to use the Figma MCP server |
+| [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide) | 2,550 | JavaScript | A guide on how to use the Figma MCP server |
 | [joshuayoes/ios-simulator-mcp](https://github.com/joshuayoes/ios-simulator-mcp) | 2,243 | JavaScript | MCP server for interacting with the iOS simulator |
-| [louislva/claude-peers-mcp](https://github.com/louislva/claude-peers-mcp) | 2,207 | TypeScript | Allow all your Claude Codes to message each other ad-hoc! |
-| [mattt/iMCP](https://github.com/mattt/iMCP) | 2,076 | Swift | A macOS app that provides an MCP server to your Messages, Contacts, Re |
+| [louislva/claude-peers-mcp](https://github.com/louislva/claude-peers-mcp) | 2,208 | TypeScript | Allow all your Claude Codes to message each other ad-hoc! |
+| [mattt/iMCP](https://github.com/mattt/iMCP) | 2,078 | Swift | A macOS app that provides an MCP server to your Messages, Contacts, Re |
 | [GongRzhe/Office-PowerPoint-MCP-Server](https://github.com/GongRzhe/Office-PowerPoint-MCP-Server) | 1,863 | Python | A MCP (Model Context Protocol) server for PowerPoint manipulation usin |
-| [svnscha/mcp-windbg](https://github.com/svnscha/mcp-windbg) | 1,690 | Python | Model Context Protocol for WinDBG |
+| [svnscha/mcp-windbg](https://github.com/svnscha/mcp-windbg) | 1,691 | Python | Model Context Protocol for WinDBG |
 | [johnson7788/MultiAgentPPT](https://github.com/johnson7788/MultiAgentPPT) | 1,646 | Python | MultiAgentPPT 是一个集成了 A2A（Agent2Agent）+ MCP（Model Context Protocol）+ AD |
-| [leonardsellem/n8n-mcp-server](https://github.com/leonardsellem/n8n-mcp-server) | 1,629 | TypeScript | MCP server that provides tools and resources for interacting with n8n  |
+| [leonardsellem/n8n-mcp-server](https://github.com/leonardsellem/n8n-mcp-server) | 1,628 | TypeScript | MCP server that provides tools and resources for interacting with n8n  |
 | [ezyang/codemcp](https://github.com/ezyang/codemcp) | 1,603 | Python | Coding assistant MCP for Claude Desktop |
-| [jordanrendric/claude-video-vision](https://github.com/jordanrendric/claude-video-vision) | 1,572 | TypeScript | Give Claude the ability to watch and understand videos — Claude Code p |
+| [jordanrendric/claude-video-vision](https://github.com/jordanrendric/claude-video-vision) | 1,581 | TypeScript | Give Claude the ability to watch and understand videos — Claude Code p |
 | [gyoridavid/short-video-maker](https://github.com/gyoridavid/short-video-maker) | 1,537 | TypeScript | Creates short videos for TikTok, Instagram Reels, and YouTube Shorts u |
 | [WenXiaoWendy/cyberboss](https://github.com/WenXiaoWendy/cyberboss) | 1,515 | JavaScript | 一个接入微信的本地生活 Agent Bridge，让 Codex / Claude Code 拥有时间感、行踪感、随机唤醒和自主唤醒能力，用 |
-| [lgazo/drawio-mcp-server](https://github.com/lgazo/drawio-mcp-server) | 1,507 | TypeScript | Draw.io Model Context Protocol (MCP) Server |
-| [wilwaldon/Claude-Code-Frontend-Design-Toolkit](https://github.com/wilwaldon/Claude-Code-Frontend-Design-Toolkit) | 1,444 | - | Everything I've found that actually makes Claude Code output better-lo |
+| [lgazo/drawio-mcp-server](https://github.com/lgazo/drawio-mcp-server) | 1,508 | TypeScript | Draw.io Model Context Protocol (MCP) Server |
+| [wilwaldon/Claude-Code-Frontend-Design-Toolkit](https://github.com/wilwaldon/Claude-Code-Frontend-Design-Toolkit) | 1,447 | - | Everything I've found that actually makes Claude Code output better-lo |
 | [harishsg993010/damn-vulnerable-MCP-server](https://github.com/harishsg993010/damn-vulnerable-MCP-server) | 1,351 | Python | Damn Vulnerable MCP Server |
 | [peterkrueck/Claude-Code-Development-Kit](https://github.com/peterkrueck/Claude-Code-Development-Kit) | 1,332 | Shell | Handle context at scale - my custom Claude Code workflow including hoo |
 | [steipete/claude-code-mcp](https://github.com/steipete/claude-code-mcp) | 1,315 | JavaScript | Claude Code as one-shot MCP server to have an agent in your agent. |
-| [Mibayy/token-savior](https://github.com/Mibayy/token-savior) | 1,237 | Python | MCP server for Claude Code: 97% token savings on code navigation + per |
+| [Mibayy/token-savior](https://github.com/Mibayy/token-savior) | 1,239 | Python | MCP server for Claude Code: 97% token savings on code navigation + per |
 | [metoro-io/mcp-golang](https://github.com/metoro-io/mcp-golang) | 1,234 | Go | Write Model Context Protocol servers in few lines of go code. Docs at  |
-| [jaw9c/awesome-remote-mcp-servers](https://github.com/jaw9c/awesome-remote-mcp-servers) | 1,232 | - | Remote MCP Servers |
-| [Softeria/ms-365-mcp-server](https://github.com/Softeria/ms-365-mcp-server) | 1,204 | TypeScript | A Model Context Protocol (MCP) server for interacting with Microsoft 3 |
-| [ref-tools/ref-tools-mcp](https://github.com/ref-tools/ref-tools-mcp) | 1,189 | TypeScript | Helping coding agents never make mistakes working with public or priva |
+| [jaw9c/awesome-remote-mcp-servers](https://github.com/jaw9c/awesome-remote-mcp-servers) | 1,234 | - | Remote MCP Servers |
+| [Softeria/ms-365-mcp-server](https://github.com/Softeria/ms-365-mcp-server) | 1,208 | TypeScript | A Model Context Protocol (MCP) server for interacting with Microsoft 3 |
+| [ref-tools/ref-tools-mcp](https://github.com/ref-tools/ref-tools-mcp) | 1,190 | TypeScript | Helping coding agents never make mistakes working with public or priva |
 
 ---
 
@@ -633,4 +633,4 @@ Pull requests welcome!
 
 ---
 
-<p align="center"><sub>✨ Auto-curated · 2026-12-09 20:15:58</sub></p>
+<p align="center"><sub>✨ Auto-curated · 2026-12-10 20:14:13</sub></p>
