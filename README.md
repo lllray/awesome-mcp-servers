@@ -619,6 +619,7 @@
 | [metoro-io/mcp-golang](https://github.com/metoro-io/mcp-golang) | 1,234 | Go | Write Model Context Protocol servers in few lines of go code. Docs at  |
 | [Softeria/ms-365-mcp-server](https://github.com/Softeria/ms-365-mcp-server) | 1,228 | TypeScript | A Model Context Protocol (MCP) server for interacting with Microsoft 3 |
 | [ref-tools/ref-tools-mcp](https://github.com/ref-tools/ref-tools-mcp) | 1,192 | TypeScript | Helping coding agents never make mistakes working with public or priva |
+| [blockvectra/mcp](https://github.com/blockvectra/mcp) | 0 | JavaScript | Hosted blockchain MCP for developers and AI agents: keyless docs, pricing, chain discovery and permitted public RPC; Data API and account tools require a key; free plan with metered usage; can broadcast signed transactions. |
 
 ---
 
