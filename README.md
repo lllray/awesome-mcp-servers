@@ -309,6 +309,7 @@
 | [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) | 5,611 | HTML | Recreate the visual styles of 100+ viral YouTube 3D & animation channe |
 | [mcncarl/yichen-skills](https://github.com/mcncarl/yichen-skills) | 5,585 | Python | Practical Agent Skills suite for Claude Code, Codex, and Antigravity:  |
 | [jordan-gibbs/hyperresearch](https://github.com/jordan-gibbs/hyperresearch) | 5,453 | Python | Convert Claude Code or Codex into the most intelligent Deep Research A |
+| [Mooncatcher Wire](https://www.mooncatcherwire.com/agents/) | 0 | Remote MCP | Free live crypto news wire ranked by market impact with no-key MCP server, search, topic pages, daily AI digest, and trading Signals. |
 
 ---
 
