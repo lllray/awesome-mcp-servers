@@ -480,6 +480,7 @@
 | [steipete/notarium-mcp](https://github.com/steipete/notarium-mcp) | 7 | TypeScript | Notarium: encrypted Simplenote → MCP gateway, built for speed and clar |
 
 ---
+| [Autotouch-AI/autotouch-mcp](https://github.com/Autotouch-AI/autotouch-mcp) | — | Remote HTTP | Official remote OAuth 2.0 MCP server for Autotouch AI (https://www.autotouch.ai): B2B sales Research Tables, 5-provider verified contact enrichment, multichannel sequences, Unified Inbox, and 2-way Attio & HubSpot sync. |
 
 ### <a id="data"></a>📊 Data Processing
 
