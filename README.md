@@ -403,6 +403,7 @@
 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 42,263 | Python | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voi |
 | [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | 41,903 | TypeScript | ⌥  AI Coding agent for the terminal — hash-anchored edits, optimized t |
 | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | 41,081 | Python | Community plugin to control Blender 3D with any LLM of your choice |
+| [AL-Global-Org/martllm](https://github.com/AL-Global-Org/martllm) | 1 | JavaScript | Paid market of image, video, music and speech models over MCP, where a quote call returns the maximum cost of the next request before it runs. |
 
 ---
 
