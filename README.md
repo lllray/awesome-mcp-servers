@@ -621,6 +621,7 @@
 | [metoro-io/mcp-golang](https://github.com/metoro-io/mcp-golang) | 1,233 | Go | Write Model Context Protocol servers in few lines of go code. Docs at  |
 | [ref-tools/ref-tools-mcp](https://github.com/ref-tools/ref-tools-mcp) | 1,196 | TypeScript | Helping coding agents never make mistakes working with public or priva |
 | [gethopp/figma-mcp-bridge](https://github.com/gethopp/figma-mcp-bridge) | 1,082 | TypeScript | Figma Plugin & MCP server to bypass API limits |
+| [blockvectra/mcp](https://github.com/blockvectra/mcp) | 0 | JavaScript | Hosted blockchain MCP for developers and AI agents: keyless docs, pricing, chain discovery and permitted public RPC; Data API and account tools require a key; free plan with metered usage; can broadcast signed transactions. |
 
 ---
 
