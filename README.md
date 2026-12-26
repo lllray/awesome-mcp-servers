@@ -620,6 +620,7 @@
 | [metoro-io/mcp-golang](https://github.com/metoro-io/mcp-golang) | 1,233 | Go | Write Model Context Protocol servers in few lines of go code. Docs at  |
 | [ref-tools/ref-tools-mcp](https://github.com/ref-tools/ref-tools-mcp) | 1,194 | TypeScript | Helping coding agents never make mistakes working with public or priva |
 | [NoOne-hub/JSReverser-MCP](https://github.com/NoOne-hub/JSReverser-MCP) | 1,075 | TypeScript | JSReverser-MCP 是一个面向 JavaScript 逆向分析的 MCP 工具，专门用于帮助开发者在真实浏览器环境中高效定位前端核 |
+| [blockvectra/mcp](https://github.com/blockvectra/mcp) | 0 | JavaScript | Hosted blockchain MCP for developers and AI agents: keyless docs, pricing, chain discovery and permitted public RPC; Data API and account tools require a key; free plan with metered usage; can broadcast signed transactions. |
 
 ---
 
