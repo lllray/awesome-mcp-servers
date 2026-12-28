@@ -309,6 +309,7 @@
 | [mendableai/firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server) | 5,632 | JavaScript | 🔥 Official Firecrawl MCP Server - Adds powerful web scraping and searc |
 | [mcncarl/yichen-skills](https://github.com/mcncarl/yichen-skills) | 5,605 | Python | Practical Agent Skills suite for Claude Code, Codex, and Antigravity:  |
 | [jordan-gibbs/hyperresearch](https://github.com/jordan-gibbs/hyperresearch) | 5,522 | Python | Convert Claude Code or Codex into the most intelligent Deep Research A |
+| [leadsets/leadsets-mcp](https://github.com/leadsets/leadsets-mcp) | 0 | TypeScript | Hosted remote MCP server for B2B people and company search, contact enrichment, email verification, and website scraping. |
 
 ---
 
