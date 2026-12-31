@@ -403,6 +403,7 @@
 | [reactive-resume/app](https://github.com/reactive-resume/app) | 42,468 | TypeScript | A one-of-a-kind resume builder that keeps your privacy in mind. Comple |
 | [amruthpillai/reactive-resume](https://github.com/amruthpillai/reactive-resume) | 42,413 | TypeScript | A one-of-a-kind resume builder that keeps your privacy in mind. Comple |
 | [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | 42,242 | TypeScript | ⌥  AI Coding agent for the terminal — hash-anchored edits, optimized t |
+| [AL-Global-Org/martllm](https://github.com/AL-Global-Org/martllm) | 1 | JavaScript | Paid market of image, video, music and speech models over MCP, where a quote call returns the maximum cost of the next request before it runs. |
 
 ---
 
